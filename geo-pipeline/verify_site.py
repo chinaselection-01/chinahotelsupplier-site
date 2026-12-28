@@ -14,7 +14,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 from render_buyer_page import REDLINE  # noqa: E402
 
 errors = []
-html_files = sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "guides", "*.html")))
+html_files = sorted(
+    glob.glob(os.path.join(ROOT, "*.html"))
+    + glob.glob(os.path.join(ROOT, "guides", "*.html"))
+    + glob.glob(os.path.join(ROOT, "categories", "*.html"))
+)
 print("Checking %d HTML pages" % len(html_files))
 
 for f in html_files:
@@ -93,6 +97,17 @@ for f in sorted(glob.glob(os.path.join(ROOT, "guides", "*.html"))):
     if len(re.findall(r'<script type="application/ld\+json">', s)) != 4:
         errors.append("JSON-LD BLOCK COUNT != 4 in %s" % rel)
     print("  %-4d words  %s" % (len(words), rel))
+
+# 5b. Category pages: 3 JSON-LD blocks, canonical, breadcrumb, collection structured data
+for f in sorted(glob.glob(os.path.join(ROOT, "categories", "*.html"))):
+    rel = os.path.relpath(f, ROOT)
+    s = open(f, encoding="utf-8").read()
+    if len(re.findall(r'<script type="application/ld\+json">', s)) != 3:
+        errors.append("CATEGORY JSON-LD BLOCK COUNT != 3 in %s" % rel)
+    if '<link rel="canonical" href="https://chinahotelsupplier.com/categories/' not in s:
+        errors.append("CATEGORY CANONICAL MISSING in %s" % rel)
+    if '"@type": "BreadcrumbList"' not in s or '"@type": "CollectionPage"' not in s:
+        errors.append("CATEGORY STRUCTURED DATA MISSING in %s" % rel)
 
 # 6. Five-place index consistency
 sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
