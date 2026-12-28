@@ -192,6 +192,23 @@ tbody tr:hover{background:#fbfaf7}
 @media(max-width:960px){.guide-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.guide-grid,.qa-box{grid-template-columns:1fr}.qa-box{padding:16px}}
 
+/* One-stop sourcing category grid */
+.sourcing-intro{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0 6px}
+.sourcing-tag{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:6px;font-size:.84rem;font-weight:600;background:var(--white);border:1px solid var(--line)}
+.sourcing-tag i{display:inline-block;width:9px;height:9px;border-radius:50%}
+.sourcing-tag--own i{background:var(--gold)}
+.sourcing-tag--partner i{background:#8a909b}
+.sourcing-group{margin-bottom:30px}
+.sourcing-group h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;margin:0 0 4px;color:var(--ink)}
+.sourcing-group .group-note{font-size:.86rem;color:var(--muted);margin:0 0 16px}
+.cat-chips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cat-chip{display:flex;align-items:center;gap:8px;padding:11px 14px;background:var(--white);border:1px solid var(--line);border-radius:6px;font-size:.88rem;color:var(--ink)}
+.cat-chip::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.cat-chip--partner::before{background:#b9bec7}
+.cat-chip--own{background:#fdfaf3;border-color:var(--gold)}
+.sourcing-note{padding:18px 22px;background:#fdfaf3;border:1px solid var(--gold);border-radius:6px;font-size:.92rem;line-height:1.65;margin:26px 0}
+.sourcing-note strong{color:var(--gold)}
+
 /* Responsive */
 @media(max-width:960px){
   .hero-grid,.split,.grid--4{grid-template-columns:1fr}
@@ -203,7 +220,11 @@ tbody tr:hover{background:#fbfaf7}
   .nav.open{display:flex}
   .menu-toggle{display:block}
 }
+@media(max-width:960px){
+  .cat-chips{grid-template-columns:repeat(2,1fr)}
+}
 @media(max-width:640px){
+  .cat-chips{grid-template-columns:1fr}
   .grid--2,.grid--3,.form-grid{grid-template-columns:1fr}
   .book-grid{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr}
