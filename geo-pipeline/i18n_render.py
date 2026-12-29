@@ -37,7 +37,7 @@ TARGET = [x[0] for x in LANGS if x[0] != "en"]
 # Strings that must stay in English (legal entity, brand, contact details)
 KEEP = [
     "E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.",
-    "E-Clean", "E-CLEAN", "ONE STOP PURCHASE",
+    "E-Clean", "E-CLEAN", "ONE STOP PURCHASE CENTER",
     "One-Stop Hotel Supplies Supplier & Manufacturer from Guangzhou | E-Clean",
 ]
 
@@ -269,7 +269,7 @@ def main():
             # New page added after v1.0: use its current English source before injection
             clean = raw
         # Keep the updated logo tagline consistent across regenerated translations
-        clean = clean.replace("<small>SMART HOME SUPPLIES</small>", "<small>ONE STOP PURCHASE</small>")
+        clean = clean.replace("<small>SMART HOME SUPPLIES</small>", "<small>ONE STOP PURCHASE CENTER</small>")
 
         # English original: string-level injection only (body untouched)
         if 'rel="alternate" hreflang="en"' not in raw:

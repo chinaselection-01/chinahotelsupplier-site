@@ -147,7 +147,7 @@ def prefix_links(s, prefix):
 def header(active="guides", prefix=""):
     return prefix_links("""<header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">E</span><span>E-CLEAN<small>ONE STOP PURCHASE</small></span></a>
+    <a class="brand" href="index.html"><span class="brand-mark">E</span><span>E-CLEAN<small>ONE STOP PURCHASE CENTER</small></span></a>
     <button class="menu-toggle" aria-label="Menu">☰</button>
     <nav class="nav">
       <a href="index.html">Home</a>
@@ -168,7 +168,7 @@ def footer(prefix=""):
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand"><span class="brand-mark">E</span><span>E-CLEAN<small>ONE STOP PURCHASE</small></span></div>
+        <div class="brand"><span class="brand-mark">E</span><span>E-CLEAN<small>ONE STOP PURCHASE CENTER</small></span></div>
         <p>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. — high-end hotel guestroom supplies and customized luxury household products. R&amp;D · Production · Customization.</p>
       </div>
       <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="catalogue.html">Product Catalogue</a></li><li><a href="sourcing.html">One-Stop Sourcing</a></li><li><a href="guides/index.html">Buyer's Guides</a></li><li><a href="customization.html">Customization</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
