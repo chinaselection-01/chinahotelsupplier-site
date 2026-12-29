@@ -37,7 +37,7 @@ TARGET = [x[0] for x in LANGS if x[0] != "en"]
 # Strings that must stay in English (legal entity, brand, contact details)
 KEEP = [
     "E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.",
-    "E-Clean", "E-CLEAN", "SMART HOME SUPPLIES",
+    "E-Clean", "E-CLEAN", "ONE STOP PURCHASE",
     "One-Stop Hotel Supplies Supplier & Manufacturer from Guangzhou | E-Clean",
 ]
 

@@ -304,7 +304,7 @@ def esc(s):
 def header():
     return """<header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="../index.html"><span class="brand-mark">E</span><span>E-CLEAN<small>SMART HOME SUPPLIES</small></span></a>
+    <a class="brand" href="../index.html"><span class="brand-mark">E</span><span>E-CLEAN<small>ONE STOP PURCHASE</small></span></a>
     <button class="menu-toggle" aria-label="Menu">☰</button>
     <nav class="nav">
       <a href="../index.html">Home</a>
@@ -325,7 +325,7 @@ def footer():
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand"><span class="brand-mark">E</span><span>E-CLEAN<small>SMART HOME SUPPLIES</small></span></div>
+        <div class="brand"><span class="brand-mark">E</span><span>E-CLEAN<small>ONE STOP PURCHASE</small></span></div>
         <p>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. — one-stop hotel supplies supplier with own production of bins and guestroom accessories in resin, acrylic and PU leather.</p>
       </div>
       <div><h4>Explore</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../catalogue.html">Product Catalogue</a></li>
