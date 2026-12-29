@@ -81,3 +81,6 @@ E-Clean operates as a one-stop hotel supplies supplier. It directly manufactures
 - [About Us](https://chinahotelsupplier.com/about.html)
 - [Contact](https://chinahotelsupplier.com/contact.html)
 - [Original 16-Page Product Manual](https://chinahotelsupplier.com/catalogue.html#manual)
+
+## Multilingual versions
+This website is published in 9 languages under /{lang}/ paths (en root, ar Arabic, nl Dutch, fr French, de German, it Italian, pt Portuguese, ru Russian, es Spanish). Language versions are linked via hreflang and an in-header language switcher. All product specifications, company facts and compliance boundaries are identical across languages.
