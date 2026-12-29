@@ -283,6 +283,10 @@ def main():
             sync_faq(s)
             inject_head(s, rel, lang, lang)
             inject_switcher(s, lang, rel)
+            if rel == "sourcing.html":
+                from sourcing_gallery import inject as inject_gallery
+                s_str, _ = inject_gallery(str(s), "/")
+                s = BeautifulSoup(s_str, "lxml")
             out = os.path.join(ROOT, lang, rel)
             os.makedirs(os.path.dirname(out), exist_ok=True)
             open(out, "w", encoding="utf-8").write(str(s))
