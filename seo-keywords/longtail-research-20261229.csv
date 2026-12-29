@@ -1,0 +1,19 @@
+﻿id,long_tail_keyword,category,intent,competitor_covered,competitor_evidence_url,our_target_page,priority,redline_note
+LT-A01,what size trash bin is best for hotel guest rooms,Informational / GEO,Yes,facilityprojectsolutions.com/?p=1047,new guide (P2),A,cite public data only; no own price/MOQ/cert
+LT-A02,trash can size guide for hotels and restaurants capacity by location,Informational / GEO,Yes,lsyplastic.com/?p=5803,new guide (P2),A,same
+LT-A03,hotel wastebasket buying guide guest room and hospitality bins,Informational / GEO,Yes,lsyplastic.com/?p=5309,new guide (P2),A,same
+LT-A04,hotel room bins bedroom bathroom and recycling,Informational / GEO,Yes,shoppersspot.com.au/blogs/blogs/hotel-room-bins-bedroom-bathroom-and-recycling,new guide (P2),A,same
+LT-A05,how to choose hotel waste bins for guestrooms,Informational / GEO,Yes (CN mainly),gd-missjian.com/knowledge/trash-bin-quote.html,guides/how-to-choose-hotel-waste-bins-for-guestrooms.html (P2-01 pending),A,publish existing P2 draft
+LT-A06,hotel bin finishes stainless steel vs coated vs resin,Informational / GEO,Partial,lsyplastic.com/?p=5309,guides/hotel-bin-finishes-stainless-steel-vs-coated-vs-resin.html (P2-02 pending),A,publish existing P2 draft
+LT-A07,pedal vs open-top vs sensor bin for hotel bathroom hygiene,Informational / GEO,Yes,beyondhygiene.net/garbage-bins-guide/decorative-trash-bins,new guide (P2),A,same
+LT-A08,ADA compliant hotel guest room trash bin placement clear floor space,Informational / GEO,Yes,facilityprojectsolutions.com/?p=1047,section in LT-A01 or new guide,B,US market only; cite ADA public standard
+LT-A09,how many wastebaskets does a 100-room hotel need,Informational / GEO,Yes,lsyplastic.com/?p=5309,section in LT-A02 or new guide,B,same
+LT-A10,fire-retardant hotel wastebasket what to look for UL 94 V-0,Informational / GEO,Yes,lsyplastic.com/?p=5309,new guide (P2),B,NEVER claim our bins are certified; educational only
+LT-B01,hotel bathroom 5L stainless steel foot pedal waste bin,Commercial / product,Yes (dense),eastonhk.en.made-in-china.com/share/UsuEYXSKHmkP/...,categories/swing-top-pedal-bins.html + new landing page,B,spec from manual only
+LT-B02,hotel lobby ashtray waste bin brushed stainless marble basin,Commercial / product,Yes (dense),eastonhk.en.made-in-china.com/product/SjgQRYvMCxhs/...,categories/lobby-receptacles.html + new landing page,B,spec from manual only
+LT-B03,leatherette double layer waste bin for hotel room 10L,Commercial / product,Yes (dense),eastonhk.en.made-in-china.com/product/CsgmGyXuEEcd/...,categories/guest-room-open-bins.html + new landing page,B,spec from manual only
+LT-B04,oval shape double layer hotel guestroom waste bin,Commercial / product,Yes (dense),sunrisehs.en.made-in-china.com/product/usVQLzdMYncx/...,categories/guest-room-open-bins.html,B,spec from manual only
+LT-B05,hotel dual compartment recycling bin 7L+7L,Commercial / product,Yes,gz-shining.en.made-in-china.com/,guides/hotel-dual-compartment-recycling-bin-manufacturer.html (published),already covered,keep
+LT-B06,one-stop hotel supplies guestroom FF&E package supplier,Commercial / one-stop,Yes,eastonhk.en.made-in-china.com/Discover.html,sourcing.html + about.html,B,one-stop sourcing wording already vetted
+LT-C01,cheap hotel pedal bin / ES8010 model number product terms,Platform red ocean,Yes (121+ items),wholesaler.made-in-china.com/cheap/hotel-pedal-bin.html,DO NOT chase,C,platform-dominated + our redline forbids price/MOQ
+LT-C02,酒店垃圾桶怎么选 / 酒店垃圾桶配置选型全解,Chinese content matrix,Yes (dense),gd-missjian.com/knowledge/trash-bin-quote.html,NOT our target (EN export site),C,CN market; MISSJIAN owns this matrix
