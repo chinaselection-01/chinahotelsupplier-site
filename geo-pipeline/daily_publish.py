@@ -64,7 +64,7 @@ def indexnow():
 def main():
     batch = sys.argv[1] if len(sys.argv) > 1 else "geo-pipeline/pages_daily.json"
     data = json.load(open(os.path.join(ROOT, batch), encoding="utf-8"))
-    assert len(data) == 2, "Daily batch must contain exactly 2 articles, got %d" % len(data)
+    assert len(data) in (1, 2), "Publish batch must contain 1 or 2 articles, got %d" % len(data)
     print("=== DAILY PUBLISH:", len(data), "articles ===")
 
     # 1. Render + 4 validators + register (English)
@@ -90,7 +90,7 @@ def main():
     if p.returncode == 0:
         print("Nothing to commit (already published?)")
     else:
-        run(["git", "commit", "-q", "-m", "Daily publish %s: %s (v1.1)" % (datetime.date.today().isoformat(), ids)])
+        run(["git", "commit", "-q", "-m", "Publish %s: %s (v1.1)" % (datetime.date.today().isoformat(), ids)])
         run(["git", "push", "-q", "origin", "main"])
 
     # 5. Wait for GitHub Pages + verify all new pages live
