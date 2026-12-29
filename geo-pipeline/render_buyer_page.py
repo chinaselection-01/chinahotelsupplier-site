@@ -310,8 +310,9 @@ def render(d):
 def validate(page_path, doc, content, batch_slugs=None):
     """Four mandatory validators. Fail fast, never write a bad page."""
     batch_slugs = batch_slugs or set()
-    # 1. Redline blacklist (exclude inline CSS, where 100% is a layout value)
+    # 1. Redline blacklist (exclude inline CSS and URL-encoded hrefs, where %20 etc. are layout/encoding)
     plain = re.sub(r'style="[^"]*"', '', content)
+    plain = re.sub(r'href="[^"]*"', '', plain)
     for label, pat in REDLINE:
         m = re.search(pat, plain)
         if m:

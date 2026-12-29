@@ -28,6 +28,7 @@ for f in html_files:
 
     # 1. Redline (exclude inline CSS)
     plain = re.sub(r'style="[^"]*"', '', s)
+    plain = re.sub(r'href="[^"]*"', '', plain)
     for label, pat in REDLINE:
         m = re.search(pat, plain)
         if m:

@@ -46,6 +46,7 @@ for lang in LANGS:
         checked += 1
         s = open(path, encoding="utf-8").read()
         plain = re.sub(r'style="[^"]*"', "", s)
+        plain = re.sub(r'href="[^"]*"', "", plain)
         # strip JSON-LD/script for redline on visible text
         vis = re.sub(r"<script.*?</script>", "", plain, flags=re.S)
         for label, pat in REDLINE + REDLINE_EXT:

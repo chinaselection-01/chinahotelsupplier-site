@@ -262,7 +262,14 @@ def main():
     for p in pages:
         rel = relpath(p)
         raw = open(p, encoding="utf-8").read()
-        clean = open(os.path.join(backup, rel), encoding="utf-8").read()
+        clean_path = os.path.join(backup, rel)
+        if os.path.exists(clean_path):
+            clean = open(clean_path, encoding="utf-8").read()
+        else:
+            # New page added after v1.0: use its current English source before injection
+            clean = raw
+        # Keep the updated logo tagline consistent across regenerated translations
+        clean = clean.replace("<small>SMART HOME SUPPLIES</small>", "<small>ONE STOP PURCHASE</small>")
 
         # English original: string-level injection only (body untouched)
         if 'rel="alternate" hreflang="en"' not in raw:
