@@ -4,7 +4,7 @@
 The static site (chinahotelsupplier.com on GitHub Pages) cannot call the cloud
 database directly (exact-Origin match) and must not redirect buyers off-domain.
 So we submit via a CORS-enabled, keyless form relay straight to
-vmai20121@outlook.com, show an inline confirmation, and stay on the page.
+705545314@qq.com, show an inline confirmation, and stay on the page.
 
 A capture-phase submit listener also suppresses the legacy mailto: handler in
 assets/js/main.js so no email client ever opens.
@@ -14,7 +14,7 @@ import re
 
 MARKER = 'id="inquiry-direct"'
 OLD_MARKER = 'id="inquiry-bridge"'
-ENDPOINT = "https://formsubmit.co/ajax/vmai20121@outlook.com"
+ENDPOINT = "https://formsubmit.co/ajax/705545314@qq.com"
 
 # Button label replacements: remove "by email" wording across all 9 languages
 BUTTONS = [
@@ -29,7 +29,7 @@ BUTTONS = [
     ("Enviar consulta por correo electrónico →", "Enviar consulta →"),
 ]
 
-OLD_NOTE = "Submitting opens your email client addressed to vmai20121@outlook.com. You can also message us directly on WhatsApp."
+OLD_NOTE = "Submitting opens your email client addressed to 705545314@qq.com. You can also message us directly on WhatsApp."
 NEW_NOTE = "Submitting sends your requirements straight to our team. You can also message us directly on WhatsApp."
 
 OK_MSG = {
@@ -44,15 +44,15 @@ OK_MSG = {
     "es": "¡Gracias! Hemos recibido su consulta. Le responderemos por correo electrónico muy pronto.",
 }
 ERR_MSG = {
-    "en": "Sorry, we could not send your inquiry. Please email vmai20121@outlook.com or message us on WhatsApp.",
-    "ar": "عذرًا، تعذر إرسال استفسارك. يرجى المراسلة على vmai20121@outlook.com أو عبر واتساب.",
-    "nl": "Sorry, uw aanvraag kon niet worden verzonden. Mail naar vmai20121@outlook.com of stuur een WhatsApp-bericht.",
-    "fr": "Désolé, votre demande n'a pas pu être envoyée. Écrivez à vmai20121@outlook.com ou contactez-nous sur WhatsApp.",
-    "de": "Entschuldigung, Ihre Anfrage konnte nicht gesendet werden. Bitte mailen Sie an vmai20121@outlook.com oder schreiben Sie per WhatsApp.",
-    "it": "Siamo spiacenti, non è stato possibile inviare la richiesta. Scriva a vmai20121@outlook.com o ci contatti su WhatsApp.",
-    "pt": "Desculpe, não foi possível enviar sua consulta. Envie um e-mail para vmai20121@outlook.com ou fale pelo WhatsApp.",
-    "ru": "Извините, не удалось отправить запрос. Напишите на vmai20121@outlook.com или в WhatsApp.",
-    "es": "Lo sentimos, no se pudo enviar su consulta. Escriba a vmai20121@outlook.com o contáctenos por WhatsApp.",
+    "en": "Sorry, we could not send your inquiry. Please email 705545314@qq.com or message us on WhatsApp.",
+    "ar": "عذرًا، تعذر إرسال استفسارك. يرجى المراسلة على 705545314@qq.com أو عبر واتساب.",
+    "nl": "Sorry, uw aanvraag kon niet worden verzonden. Mail naar 705545314@qq.com of stuur een WhatsApp-bericht.",
+    "fr": "Désolé, votre demande n'a pas pu être envoyée. Écrivez à 705545314@qq.com ou contactez-nous sur WhatsApp.",
+    "de": "Entschuldigung, Ihre Anfrage konnte nicht gesendet werden. Bitte mailen Sie an 705545314@qq.com oder schreiben Sie per WhatsApp.",
+    "it": "Siamo spiacenti, non è stato possibile inviare la richiesta. Scriva a 705545314@qq.com o ci contatti su WhatsApp.",
+    "pt": "Desculpe, não foi possível enviar sua consulta. Envie um e-mail para 705545314@qq.com ou fale pelo WhatsApp.",
+    "ru": "Извините, не удалось отправить запрос. Напишите на 705545314@qq.com или в WhatsApp.",
+    "es": "Lo sentimos, no se pudo enviar su consulta. Escriba a 705545314@qq.com o contáctenos por WhatsApp.",
 }
 
 
