@@ -64,6 +64,30 @@ PHOTOS = [
     "factory-steel-bodies.webp",
 ]
 
+VIDEO_HEADINGS = {
+    "en": "A Look Inside Production",
+    "es": "Un Vistazo a la Producción",
+    "fr": "Un Aperçu de la Production",
+    "de": "Ein Blick in die Produktion",
+    "it": "Uno Sguardo alla Produzione",
+    "pt": "Um Olhar Sobre a Produção",
+    "nl": "Een Kijkje in de Productie",
+    "ru": "Взгляд на Производство",
+    "ar": "نظرة على الإنتاج",
+}
+
+VIDEO_TEXT = {
+    "en": "Woven storage baskets being checked and packed at our workshop.",
+    "es": "Cestas de almacenamiento trenzadas revisadas y empaquetadas en nuestro taller.",
+    "fr": "Paniers de rangement tressés contrôlés et emballés dans notre atelier.",
+    "de": "Geflochtene Aufbewahrungskörbe werden in unserer Werkstatt geprüft und verpackt.",
+    "it": "Cesti di stoccaggio intrecciati controllati e imballati nel nostro laboratorio.",
+    "pt": "Cestos de armazenamento trançados verificados e embalados na nossa oficina.",
+    "nl": "Gevlochten opbergmanden worden in onze werkplaats gecontroleerd en verpakt.",
+    "ru": "Плетёные корзины для хранения проверяются и упаковываются в нашем цехе.",
+    "ar": "سلال تخزين مضفورة تُفحص وتُغلف في ورشتنا.",
+}
+
 CTA = '<section class="cta-band">'
 
 
@@ -110,6 +134,25 @@ def inject(html_text, rel="", lang="en"):
             % (eyebrow, heading, subtitle, cards)
         )
         html_text = html_text.replace(CTA, block + CTA, 1)
+        n += 1
+
+    # 3. Add the workshop video block to about.html
+    if rel == "about.html" and 'class="factory-video-wrap"' not in html_text and CTA in html_text:
+        vh = VIDEO_HEADINGS.get(lang, VIDEO_HEADINGS["en"])
+        vt = VIDEO_TEXT.get(lang, VIDEO_TEXT["en"])
+        vblock = (
+            '  <section class="section">\n'
+            '    <div class="container">\n'
+            '      <div class="section-head"><div class="eyebrow">%s</div><h2>%s</h2><p>%s</p></div>\n'
+            '      <div class="factory-video-wrap">\n'
+            '        <video controls preload="none" playsinline poster="%sassets/img/factory-video-poster.webp">'
+            '<source src="%sassets/video/factory-woven-baskets.mp4" type="video/mp4"></video>\n'
+            '      </div>\n'
+            '    </div>\n'
+            '  </section>\n\n'
+            % (EYEBROWS.get(lang, EYEBROWS["en"]), vh, vt, pre, pre)
+        )
+        html_text = html_text.replace(CTA, vblock + CTA, 1)
         n += 1
 
     return html_text, n

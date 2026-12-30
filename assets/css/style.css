@@ -274,3 +274,7 @@ html[dir="rtl"] .breadcrumb{direction:rtl}
 .factory-photo figcaption{padding:10px 12px;font-size:.78rem;line-height:1.4;color:var(--muted)}
 @media(max-width:900px){.factory-gallery{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.factory-gallery{grid-template-columns:1fr}.factory-photo img{height:260px}}
+
+/* Real factory workshop video */
+.factory-video-wrap{display:flex;justify-content:center}
+.factory-video-wrap video{width:100%;max-width:360px;max-height:640px;border-radius:var(--radius);box-shadow:var(--shadow);background:#000}
