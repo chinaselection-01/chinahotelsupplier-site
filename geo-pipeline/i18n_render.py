@@ -278,9 +278,11 @@ def main():
         # Keep sister-site cross-links on English pages (idempotent)
         from sister_sites import inject as inject_sister
         from factory_gallery import inject as inject_factory
+        from factory_map import inject as inject_map
         en_now = open(p, encoding="utf-8").read()
         en_out, _ = inject_sister(en_now, "en")
         en_out, _ = inject_factory(en_out, rel, "en")
+        en_out, _ = inject_map(en_out, "en", rel)
         if en_out != en_now:
             open(p, "w", encoding="utf-8").write(en_out)
 
@@ -295,6 +297,8 @@ def main():
             s_str, _ = inject_sister(str(s), lang)
             s = BeautifulSoup(s_str, "lxml")
             s_str, _ = inject_factory(str(s), rel, lang)
+            s = BeautifulSoup(s_str, "lxml")
+            s_str, _ = inject_map(str(s), lang, rel)
             s = BeautifulSoup(s_str, "lxml")
             if rel == "sourcing.html":
                 from sourcing_gallery import inject as inject_gallery
