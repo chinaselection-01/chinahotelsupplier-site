@@ -266,3 +266,11 @@ html[dir="rtl"] .breadcrumb{direction:rtl}
 .sister-sites__links{display:flex;flex-wrap:wrap;gap:10px 26px}
 .sister-sites__links a{color:#c7c9ce;font-size:.82rem;transition:color .2s}
 .sister-sites__links a:hover{color:var(--gold-light)}
+
+/* Real factory & warehouse gallery */
+.factory-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.factory-photo{margin:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.factory-photo img{width:100%;height:230px;object-fit:cover;display:block}
+.factory-photo figcaption{padding:10px 12px;font-size:.78rem;line-height:1.4;color:var(--muted)}
+@media(max-width:900px){.factory-gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.factory-gallery{grid-template-columns:1fr}.factory-photo img{height:260px}}
