@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>E-Clean 客户后台 · 询盘与产品管理</title>
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<style>
+:root{--ink:#1c2230;--muted:#6b7280;--line:#e5e7eb;--gold:#c9a24b;--gold-dark:#a8842f;--bg:#f6f7f9;--white:#fff;--green:#15803d;--red:#b91c1c;--radius:10px}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.55}
+a{color:var(--gold-dark)}
+.top{background:var(--ink);color:#fff;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.top .brand{font-weight:700;letter-spacing:.5px;font-size:16px}
+.top .brand small{display:block;font-size:10px;font-weight:400;color:#c9a24b;letter-spacing:1.5px}
+.top .right{display:flex;align-items:center;gap:14px;font-size:13px;color:#d1d5db}
+.btn{border:0;border-radius:8px;padding:9px 16px;font-size:13px;cursor:pointer;font-weight:600;transition:.15s}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn--gold{background:var(--gold);color:#1c2230}
+.btn--gold:hover{background:var(--gold-dark);color:#fff}
+.btn--ghost{background:transparent;border:1px solid #4b5563;color:#e5e7eb}
+.btn--ghost:hover{background:#374151}
+.btn--sm{padding:5px 10px;font-size:12px}
+.btn--danger{background:#fee2e2;color:var(--red)}
+.btn--ok{background:#dcfce7;color:var(--green)}
+.wrap{max-width:1180px;margin:0 auto;padding:24px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.hidden{display:none!important}
+/* login */
+.login-box{max-width:420px;margin:70px auto}
+.login-box h1{margin:0 0 6px;font-size:22px}
+.login-box .sub{color:var(--muted);margin:0 0 22px;font-size:13px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12px;font-weight:600;color:#374151;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:10px 12px;font-size:14px;font-family:inherit;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #e6d4a8;border-color:var(--gold)}
+.row{display:flex;gap:10px}
+.row>*{flex:1}
+.msg{padding:10px 12px;border-radius:8px;font-size:13px;margin-bottom:14px}
+.msg--err{background:#fee2e2;color:var(--red)}
+.msg--ok{background:#dcfce7;color:var(--green)}
+.msg--info{background:#eff6ff;color:#1d4ed8}
+/* dashboard */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stat .n{font-size:30px;font-weight:700;line-height:1.1;color:var(--gold-dark)}
+.stat .l{color:var(--muted);font-size:12px;margin-top:6px}
+.tabs{display:flex;gap:8px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.tab{padding:10px 18px;cursor:pointer;border:0;background:none;font-size:14px;font-weight:600;color:var(--muted);border-bottom:3px solid transparent}
+.tab.active{color:var(--ink);border-bottom-color:var(--gold)}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.panel-head h2{margin:0;font-size:17px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;background:#fafafa}
+td .sub{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:600}
+.badge--new{background:#fef3c7;color:#92400e}
+.badge--read{background:#e0e7ff;color:#3730a3}
+.badge--replied{background:#dcfce7;color:var(--green)}
+.badge--archived{background:#f3f4f6;color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.filter{display:flex;gap:8px;align-items:center}
+.filter select{border:1px solid #d1d5db;border-radius:8px;padding:7px 10px;font-size:13px;background:#fff}
+/* modal */
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50}
+.modal{background:#fff;border-radius:12px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:24px}
+.modal h3{margin:0 0 16px;font-size:17px}
+.modal .foot{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.wrap{padding:14px}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand">E-CLEAN <small>ONE STOP PURCHASE CENTER</small></div>
+  <div class="right">
+    <span id="who"></span>
+    <button class="btn btn--ghost btn--sm hidden" id="logout">退出登录</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- LOGIN -->
+  <div class="card login-box" id="loginView">
+    <h1>客户后台登录</h1>
+    <p class="sub">仅对已授权邮箱开放，用于查看询盘与管理产品</p>
+    <div id="loginMsg"></div>
+    <div class="field">
+      <label for="email">邮箱</label>
+      <input id="email" type="email" placeholder="your@company.com" autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="code">验证码</label>
+      <div class="row">
+        <input id="code" type="text" inputmode="numeric" placeholder="6 位验证码">
+        <button class="btn btn--ghost" type="button" id="sendCode" style="flex:0 0 auto">获取验证码</button>
+      </div>
+    </div>
+    <button class="btn btn--gold" id="doLogin" style="width:100%">登录</button>
+    <p class="sub" style="margin:16px 0 0;font-size:12px">首次输入邮箱后点「获取验证码」，收到邮件填入验证码即可登录。若提示无权限，请联系管理员把你的邮箱加入白名单。</p>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashView" class="hidden">
+    <div class="stats">
+      <div class="stat"><div class="n" id="stTotal">–</div><div class="l">询盘总数</div></div>
+      <div class="stat"><div class="n" id="stNew">–</div><div class="l">待处理（新询盘）</div></div>
+      <div class="stat"><div class="n" id="stReplied">–</div><div class="l">已回复</div></div>
+      <div class="stat"><div class="n" id="stProducts">–</div><div class="l">产品条目</div></div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="inquiries">询盘管理</button>
+      <button class="tab" data-tab="products">产品管理</button>
+    </div>
+
+    <!-- INQUIRIES -->
+    <div id="tabInquiries">
+      <div class="card">
+        <div class="panel-head">
+          <h2>买家询盘</h2>
+          <div class="filter">
+            <select id="inqFilter">
+              <option value="">全部状态</option>
+              <option value="new">新询盘</option>
+              <option value="read">已查看</option>
+              <option value="replied">已回复</option>
+              <option value="archived">已归档</option>
+            </select>
+            <button class="btn btn--ghost btn--sm" id="refreshInq">刷新</button>
+          </div>
+        </div>
+        <div id="inqMsg"></div>
+        <div style="overflow-x:auto"><table>
+          <thead><tr><th style="width:130px">买家</th><th style="width:180px">联系</th><th>需求</th><th style="width:110px">状态</th><th style="width:150px">操作</th></tr></thead>
+          <tbody id="inqBody"></tbody>
+        </table></div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div id="tabProducts" class="hidden">
+      <div class="card">
+        <div class="panel-head">
+          <h2>产品目录</h2>
+          <div class="filter">
+            <button class="btn btn--ghost btn--sm" id="refreshProd">刷新</button>
+            <button class="btn btn--gold btn--sm" id="addProd">+ 新增产品</button>
+          </div>
+        </div>
+        <div id="prodMsg"></div>
+        <div style="overflow-x:auto"><table>
+          <thead><tr><th style="width:110px">SKU</th><th>名称</th><th style="width:140px">系列</th><th style="width:80px">状态</th><th style="width:130px">操作</th></tr></thead>
+          <tbody id="prodBody"></tbody>
+        </table></div>
+        <p class="sub" style="color:var(--muted);font-size:12px;margin:14px 0 0">说明：此产品目录用于后台维护与报价备查，不会自动改动已上线的静态官网页面。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT MODAL -->
+<div class="mask hidden" id="prodMask">
+  <div class="modal">
+    <h3 id="prodModalTitle">新增产品</h3>
+    <div id="prodModalMsg"></div>
+    <input type="hidden" id="pId">
+    <div class="row">
+      <div class="field"><label>SKU / 货号</label><input id="pSku" placeholder="如 DS344"></div>
+      <div class="field"><label>状态</label><select id="pStatus"><option value="active">上架</option><option value="inactive">停用</option></select></div>
+    </div>
+    <div class="field"><label>产品名称 *</label><input id="pName" placeholder="产品中文或英文名称"></div>
+    <div class="row">
+      <div class="field"><label>系列</label><input id="pSeries" placeholder="如 客房垃圾桶"></div>
+      <div class="field"><label>品类</label><input id="pCategory" placeholder="如 不锈钢桶"></div>
+    </div>
+    <div class="field"><label>规格描述</label><textarea id="pSpecs" rows="3" placeholder="尺寸、材质、容量等"></textarea></div>
+    <div class="field"><label>图片链接（可选）</label><input id="pImage" placeholder="https://..."></div>
+    <div class="field"><label>排序（数字越小越靠前）</label><input id="pSort" type="number" value="0"></div>
+    <div class="foot">
+      <button class="btn btn--ghost" id="cancelProd">取消</button>
+      <button class="btn btn--gold" id="saveProd">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- INQUIRY DETAIL MODAL -->
+<div class="mask hidden" id="inqMask">
+  <div class="modal">
+    <h3>询盘详情</h3>
+    <div id="inqDetail"></div>
+    <div class="foot"><button class="btn btn--ghost" id="closeInq">关闭</button></div>
+  </div>
+</div>
+
+<script>
+const PUB = {
+  endpoint: "https://eclean-hotel-supplies.app.workbuddy.host",
+  oauthRelayBaseUrl: "https://www.workbuddy.cn/v2/as/genie-baas/oauth",
+  publishableKey: "wbpk_1tuwJIb7B9nCfl4ZLvDAvz_bas0qdxVF5yeSnH66VwGGnX2b5FDgepz"
+};
+const cloud = WorkBuddyCloud.createWorkBuddyCloud(PUB);
+
+let session = null;
+let pendingOtp = null;
+let allInquiries = [];
+let allProducts = [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = s => { if(!s) return ''; const d=new Date(s); return isNaN(d)?String(s):d.toLocaleString('zh-CN',{hour12:false}); };
+function msg(el, text, kind){ el.innerHTML = text ? '<div class="msg msg--'+kind+'">'+esc(text)+'</div>' : ''; }
+
+async function restore(){
+  const { data, error } = await cloud.auth.getSession();
+  if(!error && data) { await enter(data); }
+}
+async function enter(s){
+  const user = s.user || {};
+  const email = (user.email || '').toLowerCase();
+  // whitelist gate at DB level too, but check explicitly for a clear message
+  const { data: allow, error } = await cloud.database.from('admin_emails').select('email').eq('email', email);
+  if(error){ msg($('loginMsg'), '校验权限失败：'+error.message, 'err'); return; }
+  if(!allow || allow.length === 0){
+    await cloud.auth.signOut();
+    msg($('loginMsg'), '该邮箱未获授权，无法进入后台。请联系管理员添加白名单。', 'err');
+    return;
+  }
+  session = s;
+  $('who').textContent = email;
+  $('loginView').classList.add('hidden');
+  $('dashView').classList.remove('hidden');
+  $('logout').classList.remove('hidden');
+  await Promise.all([loadInquiries(), loadProducts()]);
+}
+
+$('sendCode').addEventListener('click', async () => {
+  const email = $('email').value.trim().toLowerCase();
+  if(!email){ msg($('loginMsg'),'请先填写邮箱','err'); return; }
+  $('sendCode').disabled = true;
+  const sent = await cloud.auth.sendOtp({ email });
+  $('sendCode').disabled = false;
+  if(sent.error){ msg($('loginMsg'), '发送验证码失败：'+sent.error.message, 'err'); return; }
+  pendingOtp = { email, verificationId: sent.data.verificationId, isExistingUser: sent.data.isExistingUser };
+  msg($('loginMsg'), '验证码已发送到 '+email+'，请查收邮件（含垃圾箱）', 'ok');
+});
+$('doLogin').addEventListener('click', async () => {
+  const email = $('email').value.trim().toLowerCase();
+  const token = $('code').value.trim();
+  if(!pendingOtp || pendingOtp.email !== email){ msg($('loginMsg'),'请先为该邮箱获取验证码','err'); return; }
+  if(!token){ msg($('loginMsg'),'请填写验证码','err'); return; }
+  $('doLogin').disabled = true;
+  const done = await cloud.auth.verifyOtp({
+    email: pendingOtp.email,
+    verificationId: pendingOtp.verificationId,
+    isExistingUser: pendingOtp.isExistingUser,
+    token
+  });
+  $('doLogin').disabled = false;
+  if(done.error){ msg($('loginMsg'), '登录失败：'+done.error.message, 'err'); return; }
+  pendingOtp = null;
+  const cur = await cloud.auth.getSession();
+  if(cur.error || !cur.data){ msg($('loginMsg'),'登录状态获取失败，请重试','err'); return; }
+  await enter(cur.data);
+});
+$('logout').addEventListener('click', async () => {
+  await cloud.auth.signOut();
+  session = null;
+  $('dashView').classList.add('hidden');
+  $('loginView').classList.remove('hidden');
+  $('logout').classList.add('hidden');
+  $('who').textContent = '';
+});
+
+document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  t.classList.add('active');
+  const k = t.dataset.tab;
+  $('tabInquiries').classList.toggle('hidden', k !== 'inquiries');
+  $('tabProducts').classList.toggle('hidden', k !== 'products');
+}));
+
+async function loadInquiries(){
+  const { data, error } = await cloud.database.from('inquiries').select('*').order('created_at',{ascending:false});
+  if(error){ msg($('inqMsg'),'读取询盘失败：'+error.message,'err'); return; }
+  allInquiries = data || [];
+  renderStats();
+  renderInquiries();
+}
+function renderStats(){
+  $('stTotal').textContent = allInquiries.length;
+  $('stNew').textContent = allInquiries.filter(x=>x.status==='new').length;
+  $('stReplied').textContent = allInquiries.filter(x=>x.status==='replied').length;
+  $('stProducts').textContent = allProducts.length;
+}
+function renderInquiries(){
+  const f = $('inqFilter').value;
+  const rows = f ? allInquiries.filter(x=>x.status===f) : allInquiries;
+  if(!rows.length){ $('inqBody').innerHTML = '<tr><td colspan="5" class="empty">暂无询盘</td></tr>'; return; }
+  const label = {new:'新询盘',read:'已查看',replied:'已回复',archived:'已归档'};
+  $('inqBody').innerHTML = rows.map(r => '<tr>'+
+    '<td>'+esc(r.name)+(r.company?'<span class="sub">'+esc(r.company)+'</span>':'')+'</td>'+
+    '<td>'+esc(r.email)+(r.phone?'<span class="sub">'+esc(r.phone)+'</span>':'')+'</td>'+
+    '<td>'+(r.series?'<strong>'+esc(r.series)+'</strong>':'')+
+      (r.quantity?' · '+esc(r.quantity):'')+(r.destination?' · '+esc(r.destination):'')+
+      (r.message?'<span class="sub">'+esc(r.message).slice(0,180)+'</span>':'')+
+      '<span class="sub">'+fmt(r.created_at)+'</span></td>'+
+    '<td><span class="badge badge--'+esc(r.status||'new')+'">'+(label[r.status]||'新询盘')+'</span></td>'+
+    '<td><button class="btn btn--sm btn--ghost" data-act="view" data-id="'+r.id+'">详情</button> '+
+      (r.status!=='replied'?'<button class="btn btn--sm btn--ok" data-act="replied" data-id="'+r.id+'">已回复</button>':'')+
+      ' <button class="btn btn--sm btn--danger" data-act="del" data-id="'+r.id+'">删</button></td>'+
+  '</tr>').join('');
+}
+$('inqBody').addEventListener('click', async e => {
+  const b = e.target.closest('button[data-act]'); if(!b) return;
+  const id = Number(b.dataset.id), act = b.dataset.act;
+  const r = allInquiries.find(x=>x.id===id); if(!r) return;
+  if(act==='view'){
+    if(r.status==='new'){ await cloud.database.from('inquiries').update({status:'read'}).eq('id',id); r.status='read'; renderInquiries(); }
+    $('inqDetail').innerHTML =
+      '<div class="field"><label>买家</label><div>'+esc(r.name)+(r.company?' / '+esc(r.company):'')+'</div></div>'+
+      '<div class="field"><label>邮箱</label><div>'+esc(r.email)+'</div></div>'+
+      (r.phone?'<div class="field"><label>电话 / WhatsApp</label><div>'+esc(r.phone)+'</div></div>':'')+
+      (r.series?'<div class="field"><label>产品系列</label><div>'+esc(r.series)+'</div></div>':'')+
+      (r.quantity?'<div class="field"><label>预估数量</label><div>'+esc(r.quantity)+'</div></div>':'')+
+      (r.destination?'<div class="field"><label>目的港 / 城市</label><div>'+esc(r.destination)+'</div></div>':'')+
+      '<div class="field"><label>详细要求</label><div style="white-space:pre-wrap">'+esc(r.message||'—')+'</div></div>'+
+      '<div class="field"><label>提交时间</label><div>'+fmt(r.created_at)+'</div></div>';
+    $('inqMask').classList.remove('hidden');
+  } else if(act==='replied'){
+    await cloud.database.from('inquiries').update({status:'replied'}).eq('id',id);
+    await loadInquiries();
+  } else if(act==='del'){
+    if(!confirm('确定删除这条询盘？删除后不可恢复。')) return;
+    await cloud.database.from('inquiries').delete().eq('id',id);
+    await loadInquiries();
+  }
+});
+$('inqFilter').addEventListener('change', renderInquiries);
+$('refreshInq').addEventListener('click', loadInquiries);
+$('closeInq').addEventListener('click', ()=>$('inqMask').classList.add('hidden'));
+
+async function loadProducts(){
+  const { data, error } = await cloud.database.from('products').select('*').order('sort_order',{ascending:true}).order('created_at',{ascending:false});
+  if(error){ msg($('prodMsg'),'读取产品失败：'+error.message,'err'); return; }
+  allProducts = data || [];
+  renderStats();
+  renderProducts();
+}
+function renderProducts(){
+  if(!allProducts.length){ $('prodBody').innerHTML = '<tr><td colspan="5" class="empty">暂无产品，点「+ 新增产品」添加</td></tr>'; return; }
+  $('prodBody').innerHTML = allProducts.map(p => '<tr>'+
+    '<td>'+esc(p.sku||'—')+'</td>'+
+    '<td>'+esc(p.name)+(p.specs?'<span class="sub">'+esc(p.specs).slice(0,120)+'</span>':'')+'</td>'+
+    '<td>'+esc(p.series||'—')+'</td>'+
+    '<td>'+(p.status==='active'?'<span class="badge badge--replied">上架</span>':'<span class="badge badge--archived">停用</span>')+'</td>'+
+    '<td><button class="btn btn--sm btn--ghost" data-act="edit" data-id="'+p.id+'">编辑</button> '+
+      '<button class="btn btn--sm btn--danger" data-act="del" data-id="'+p.id+'">删</button></td>'+
+  '</tr>').join('');
+}
+$('prodBody').addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]'); if(!b) return;
+  const id = Number(b.dataset.id), act = b.dataset.act;
+  const p = allProducts.find(x=>x.id===id); if(!p) return;
+  if(act==='edit'){
+    $('prodModalTitle').textContent='编辑产品';
+    $('pId').value=p.id; $('pSku').value=p.sku||''; $('pStatus').value=p.status||'active';
+    $('pName').value=p.name||''; $('pSeries').value=p.series||''; $('pCategory').value=p.category||'';
+    $('pSpecs').value=p.specs||''; $('pImage').value=p.image_url||''; $('pSort').value=p.sort_order||0;
+    msg($('prodModalMsg'),'','');
+    $('prodMask').classList.remove('hidden');
+  } else if(act==='del'){
+    if(!confirm('确定删除产品「'+p.name+'」？不可恢复。')) return;
+    cloud.database.from('products').delete().eq('id',id).then(()=>loadProducts());
+  }
+});
+$('addProd').addEventListener('click', () => {
+  $('prodModalTitle').textContent='新增产品';
+  ['pId','pSku','pName','pSeries','pCategory','pSpecs','pImage'].forEach(k=>$(k).value='');
+  $('pStatus').value='active'; $('pSort').value=0;
+  msg($('prodModalMsg'),'','');
+  $('prodMask').classList.remove('hidden');
+});
+$('cancelProd').addEventListener('click', ()=>$('prodMask').classList.add('hidden'));
+$('saveProd').addEventListener('click', async () => {
+  const name = $('pName').value.trim();
+  if(!name){ msg($('prodModalMsg'),'请填写产品名称','err'); return; }
+  const payload = {
+    sku: $('pSku').value.trim() || null,
+    name,
+    series: $('pSeries').value.trim() || null,
+    category: $('pCategory').value.trim() || null,
+    specs: $('pSpecs').value.trim() || null,
+    image_url: $('pImage').value.trim() || null,
+    status: $('pStatus').value,
+    sort_order: Number($('pSort').value)||0,
+    updated_at: new Date().toISOString()
+  };
+  const id = $('pId').value;
+  const res = id ? await cloud.database.from('products').update(payload).eq('id',Number(id)).select()
+                 : await cloud.database.from('products').insert(payload).select();
+  if(res.error){ msg($('prodModalMsg'),'保存失败：'+res.error.message,'err'); return; }
+  $('prodMask').classList.add('hidden');
+  await loadProducts();
+});
+$('refreshProd').addEventListener('click', loadProducts);
+
+restore();
+</script>
+</body>
+</html>

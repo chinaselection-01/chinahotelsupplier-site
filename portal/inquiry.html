@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Send Inquiry — E-Clean</title>
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<style>
+:root{--ink:#1c2230;--muted:#6b7280;--line:#e5e7eb;--gold:#c9a24b;--gold-dark:#a8842f;--bg:#f6f7f9;--white:#fff;--green:#15803d;--red:#b91c1c;--radius:10px}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.55}
+.top{background:var(--ink);color:#fff;padding:14px 24px}
+.top .brand{font-weight:700;letter-spacing:.5px;font-size:16px}
+.top .brand small{display:block;font-size:10px;font-weight:400;color:#c9a24b;letter-spacing:1.5px}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
+h1{margin:6px 0 8px;font-size:24px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:6px}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-size:12px;font-weight:600;color:#374151;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:10px 12px;font-size:14px;font-family:inherit;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #e6d4a8;border-color:var(--gold)}
+.btn{border:0;border-radius:8px;padding:11px 20px;font-size:14px;cursor:pointer;font-weight:600}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn--gold{background:var(--gold);color:#1c2230}
+.btn--gold:hover{background:var(--gold-dark);color:#fff}
+.msg{padding:11px 14px;border-radius:8px;font-size:13px;margin-bottom:16px}
+.msg--err{background:#fee2e2;color:var(--red)}
+.msg--ok{background:#dcfce7;color:var(--green)}
+.foot{margin-top:16px}
+.note{color:var(--muted);font-size:12px;margin:12px 0 0}
+@media(max-width:560px){.form-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><div class="brand">E-CLEAN <small>ONE STOP PURCHASE CENTER</small></div></div>
+<div class="wrap">
+  <div class="card">
+    <div class="eyebrow">Product Inquiry</div>
+    <h1>Tell Us What You Need</h1>
+    <p class="sub">Send your requirements and our team will get back to you. Fields marked * are required.</p>
+    <div id="msg"></div>
+    <form id="f" class="form-grid">
+      <div class="field"><label for="name">Your Name *</label><input id="name" name="name" required placeholder="Full name"></div>
+      <div class="field"><label for="company">Company / Hotel</label><input id="company" name="company" placeholder="Company or property name"></div>
+      <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="name@company.com"></div>
+      <div class="field"><label for="phone">WhatsApp / Phone</label><input id="phone" name="phone" placeholder="+86 ..."></div>
+      <div class="field full"><label for="series">Product Series / Model</label><select id="series" name="series">
+        <option value="">Select a series (or write below)</option>
+        <option>Guest Room Cans — Coated-finish Round Bins</option>
+        <option>Stainless Steel Round Bins (8L–22L)</option>
+        <option>Ribbed Bins (10L / 15L)</option>
+        <option>Swing-top &amp; Pedal Bins</option>
+        <option>Slim Bins</option>
+        <option>Square Bins</option>
+        <option>Lobby Receptacle &amp; Environment Bins</option>
+        <option>Human-Figure Bins</option>
+        <option>Sorting &amp; Beverage Bins</option>
+        <option>Resin Crafts</option>
+        <option>Acrylic Products</option>
+        <option>Leather Tissue Boxes / Organizers</option>
+        <option>Custom / Multiple Series</option>
+      </select></div>
+      <div class="field"><label for="quantity">Estimated Quantity</label><input id="quantity" name="quantity" placeholder="e.g. 500 pcs"></div>
+      <div class="field"><label for="destination">Destination / Port</label><input id="destination" name="destination" placeholder="City or port"></div>
+      <div class="field full"><label for="message">Finish, Logo &amp; Other Requirements</label><textarea id="message" name="message" rows="5" placeholder="Colours, dimensions, logo artwork, inner liner, packing or any other specification..."></textarea></div>
+      <div class="field full foot"><button class="btn btn--gold" id="submit" type="submit">Send Inquiry →</button></div>
+    </form>
+    <p class="note">Your inquiry is recorded directly in our system. We usually reply by email.</p>
+  </div>
+</div>
+<script>
+const cloud = WorkBuddyCloud.createWorkBuddyCloud({
+  endpoint: "https://eclean-hotel-supplies.app.workbuddy.host",
+  oauthRelayBaseUrl: "https://www.workbuddy.cn/v2/as/genie-baas/oauth",
+  publishableKey: "wbpk_1tuwJIb7B9nCfl4ZLvDAvz_bas0qdxVF5yeSnH66VwGGnX2b5FDgepz"
+});
+const $ = id => document.getElementById(id);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function msg(t,k){ $('msg').innerHTML = t ? '<div class="msg msg--'+k+'">'+esc(t)+'</div>' : ''; }
+// prefill from query string carried over from the static site form
+const q = new URLSearchParams(location.search);
+['name','company','email','phone','series','quantity','destination','message'].forEach(k=>{
+  const v = q.get(k); if(v) $(k).value = v;
+});
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const payload = {
+    name: $('name').value.trim(),
+    company: $('company').value.trim() || null,
+    email: $('email').value.trim(),
+    phone: $('phone').value.trim() || null,
+    series: $('series').value.trim() || null,
+    quantity: $('quantity').value.trim() || null,
+    destination: $('destination').value.trim() || null,
+    message: $('message').value.trim() || null
+  };
+  if(!payload.name || !payload.email){ msg('Please fill in your name and email.','err'); return; }
+  $('submit').disabled = true;
+  const res = await cloud.database.from('inquiries').insert(payload);
+  $('submit').disabled = false;
+  if(res.error){ msg('Sorry, could not submit: '+res.error.message+'. Please contact us by email.','err'); return; }
+  $('f').reset();
+  msg('Thank you! Your inquiry has been received. We will get back to you soon.','ok');
+});
+</script>
+</body>
+</html>

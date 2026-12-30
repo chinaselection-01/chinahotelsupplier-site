@@ -112,9 +112,9 @@
 <div class="field"><label for="quantity">الكمية المقدرة</label><input id="quantity" name="quantity" placeholder="على سبيل المثال 500 جهاز كمبيوتر شخصى"/></div>
 <div class="field"><label for="destination">الوجهة / الميناء</label><input id="destination" name="destination" placeholder="المدينة أو الميناء"/></div>
 <div class="field full"><label for="message">النهاية والشعار والمتطلبات الأخرى</label><textarea id="message" name="message" placeholder="الألوان، الأبعاد، الشعار الفني، البطانة الداخلية، التغليف أو أي مواصفات أخرى..." rows="5"></textarea></div>
-<div class="field full"><button class="btn btn--gold" type="submit">إرسال الاستفسار عن طريق البريد الإلكتروني →</button></div>
+<div class="field full"><button class="btn btn--gold" type="submit">إرسال الاستفسار →</button></div>
 </div>
-<p class="muted" style="font-size:.78rem;margin:14px 0 0">Submitting opens your email client addressed to vmai20121@outlook.com. You can also message us directly on WhatsApp.</p>
+<p class="muted" style="font-size:.78rem;margin:14px 0 0">Submitting sends your requirements straight to our inquiry system. You can also message us directly on WhatsApp.</p>
 </form>
 </div>
 </div>
@@ -162,5 +162,18 @@
 <script src="/assets/js/main.js"></script>
 <script>(function(){var b=document.querySelector('.lang-switch__btn'),m=document.querySelector('.lang-switch__menu');if(!b||!m)return;b.addEventListener('click',function(e){e.stopPropagation();m.classList.toggle('open');});document.addEventListener('click',function(){m.classList.remove('open');});})();</script><script src="https://map.qq.com/api/gljs?v=1.exp&amp;key=Please apply for your own key at the Tencent Location Service Open Platform and replace this placeholder"></script>
 <script>(function(){var k="Please apply for your own key at the Tencent Location Service Open Platform and replace this placeholder";if(k.indexOf("Please apply for your own key")===0||typeof TMap==="undefined")return;try{var m=new TMap.Map("factory-map-canvas",{zoom:14,center:new TMap.LatLng(22.905,113.34)});new TMap.MultiMarker({map:m,styles:{pin:new TMap.MarkerStyle({width:28,height:38,anchor:{x:14,y:38},src:"data:image/svg+xml;utf8,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='28' height='38' viewBox='0 0 28 38'><path fill='%23c9a24b' d='M14 0C6.3 0 0 6.3 0 14c0 10 14 24 14 24s14-14 14-24C28 6.3 21.7 0 14 0z'/><circle cx='14' cy='14' r='5' fill='%23fff'/></svg>")})},geometries:[{id:"f1",styleId:"pin",position:new TMap.LatLng(22.905,113.34)}]});var box=document.querySelector("#factory-map-canvas .factory-map-fallback");if(box)box.style.display="none";}catch(e){}})();</script>
-</body>
+<scriptid="inquiry-bridge">
+(function(){
+  var f=document.getElementById("inquiry-form");if(!f)return;
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var p=new URLSearchParams();
+    ["name","company","email","phone","series","quantity","destination","message"].forEach(function(k){
+      var el=f.elements.namedItem(k);if(el&amp;&amp;el.value)p.set(k,el.value);
+    });
+    window.location.href="https://eclean-hotel-supplies.app.workbuddy.host/portal/inquiry.html?sharecode=PHCRAVIYOC"+(p.toString()?"&amp;"+p.toString():"");
+  });
+})();
+
+</scriptid="inquiry-bridge"></body>
 </html>
