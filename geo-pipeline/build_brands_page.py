@@ -152,7 +152,7 @@ PAGE = {
         },
         {
             "q": "What should I send to start a custom development inquiry?",
-            "a": "A reference photo, sketch or sample is the best starting point, plus your target capacity, approximate dimensions, material, finish, lid mechanism, logo requirement and quantity. Contact E-Clean at 705545314@qq.com or via the contact page to discuss your project.",
+            "a": "A reference photo, sketch or sample is the best starting point, plus your target capacity, approximate dimensions, material, finish, lid mechanism, logo requirement and quantity. Contact E-Clean at vmai20121@outlook.com or via the contact page to discuss your project.",
         },
     ],
     "related": [
@@ -160,7 +160,7 @@ PAGE = {
         {"tag": "Buyer's Guides", "label": "Hotel Bin Finishes: Stainless Steel vs Coated Metal vs Resin", "href": "hotel-bin-finishes-stainless-steel-vs-coated-vs-resin.html"},
         {"tag": "Custom Service", "label": "OEM / ODM Hotel Guestroom Accessories", "href": "oem-odm-hotel-guestroom-accessories-china.html"},
     ],
-    "next_step": "Have a waste bin design in mind from a hotel, a design award or an industry article? Send a reference photo, drawing or sample plus your target capacity, finish, logo and quantity to E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. at 705545314@qq.com — we develop comparable hotel and commercial waste bins to your specification.",
+    "next_step": "Have a waste bin design in mind from a hotel, a design award or an industry article? Send a reference photo, drawing or sample plus your target capacity, finish, logo and quantity to E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. at vmai20121@outlook.com — we develop comparable hotel and commercial waste bins to your specification.",
 }
 
 

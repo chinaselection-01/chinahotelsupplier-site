@@ -104,14 +104,14 @@ PAGES = [
             {"q": "Can E-Clean develop a hotel trash bin similar to a style I found online?", "a": "Yes. E-Clean focuses on the design and development of hotel waste bins and guestroom accessories. Send a photo, sketch, dimension sheet or sample together with your target capacity, finish, logo and sorting requirements, and we will propose a custom development plan."},
             {"q": "Which innovative features are buyers asking for in 2026?", "a": "The most requested features are touchless sensor or foot-sensor opening, modular multi-compartment sorting, airtight pedal sealing with odour control, soft-close and anti-pinch lids, bamboo or wood-accent tops on recycled steel bodies, and front-access removable inner buckets for faster housekeeping."},
             {"q": "Why are modular sorting bins becoming standard in hotels?", "a": "Sustainability rules such as the EU Single-Use Plastics Directive, expanding EPR schemes and local zero-waste hotel guidance push properties to separate waste at source. A modular station lets a hotel change the number of streams and signage as regulations evolve without replacing the entire bin."},
-            {"q": "How do I start a custom development project with E-Clean?", "a": "Send your reference image or drawing, target dimensions, capacity, finish, logo and destination market to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will review feasibility and confirm the specification and quotation before tooling or production."}
+            {"q": "How do I start a custom development project with E-Clean?", "a": "Send your reference image or drawing, target dimensions, capacity, finish, logo and destination market to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will review feasibility and confirm the specification and quotation before tooling or production."}
         ],
         "related": [
             {"tag": "Industry Trends", "label": "Zero-Waste Hotel Waste Bin Procurement 2026", "href": "zero-waste-hotel-waste-bin-procurement-2026.html"},
             {"tag": "Buyer's Guide", "label": "Hotel Waste Bin Durability & Odor Sealing", "href": "hotel-waste-bin-durability-odor-sealing-guide.html"},
             {"tag": "Customization", "label": "OEM & ODM Hotel Guestroom Accessories", "href": "oem-odm-hotel-guestroom-accessories-china.html"}
         ],
-        "next_step": "Want to develop a trash bin similar to one of these styles? Send a reference photo, drawing or sample, plus your target capacity, finish, logo and destination market, to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean focuses on hotel waste bin design and development and will confirm feasibility and quotation with you."
+        "next_step": "Want to develop a trash bin similar to one of these styles? Send a reference photo, drawing or sample, plus your target capacity, finish, logo and destination market, to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean focuses on hotel waste bin design and development and will confirm feasibility and quotation with you."
     },
     {
         "id": "N-02",
@@ -178,7 +178,7 @@ PAGES = [
             {"tag": "Buyer's Guide", "label": "Hotel Waste Bin Durability & Odor Sealing", "href": "hotel-waste-bin-durability-odor-sealing-guide.html"},
             {"tag": "Sorting", "label": "Hotel Dual-Compartment Recycling Bin Manufacturer", "href": "hotel-dual-compartment-recycling-bin-manufacturer.html"}
         ],
-        "next_step": "Planning a zero-waste hotel programme? Send your sorting layout, compartment count, dimensions, signage and finish requirements to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm feasibility and quotation for custom development."
+        "next_step": "Planning a zero-waste hotel programme? Send your sorting layout, compartment count, dimensions, signage and finish requirements to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm feasibility and quotation for custom development."
     },
     {
         "id": "N-03",
@@ -237,14 +237,14 @@ PAGES = [
             {"q": "Which parts fail first on a commercial hotel bin?", "a": "Typically the pedal linkage, the castor wheels on large bins, and thin-gauge plastic bodies that crack or dent. Metal pedal linkages, reinforced wheel assemblies with a metal axle, and thick-walled bodies are the upgrades that extend service life."},
             {"q": "Should a hotel choose a pedal bin or a touchless sensor bin?", "a": "Both work well when engineered properly. Pedal bins with a metal linkage and airtight seal are reliable in guest bathrooms and need no power; touchless sensor bins suit high-hygiene washrooms and add a stay-open mode for cleaning. E-Clean can develop either type to your specification."},
             {"q": "Are the bins pictured here E-Clean products?", "a": "No. They are credited market reference images from BINBIN (binbingroup.com) and Foshan Yiwei Smart Home (sourcingai.com), shown to illustrate durability features. Copyright remains with the original owner, and E-Clean develops similar styles to order."},
-            {"q": "Can E-Clean build a heavy-duty bin for a specific hotel project?", "a": "Yes. Send your reference photo or drawing, target capacity, lid mechanism, sealing requirement, material, finish and destination market to 705545314@qq.com or WhatsApp +86 186 6602 3051, and E-Clean will confirm feasibility and quotation for custom development."}
+            {"q": "Can E-Clean build a heavy-duty bin for a specific hotel project?", "a": "Yes. Send your reference photo or drawing, target capacity, lid mechanism, sealing requirement, material, finish and destination market to vmai20121@outlook.com or WhatsApp +86 186 6602 3051, and E-Clean will confirm feasibility and quotation for custom development."}
         ],
         "related": [
             {"tag": "Industry Trends", "label": "Innovative Hotel Trash Bin Designs 2026", "href": "innovative-hotel-trash-bin-designs-2026.html"},
             {"tag": "Policy", "label": "Zero-Waste Hotel Waste Bin Procurement 2026", "href": "zero-waste-hotel-waste-bin-procurement-2026.html"},
             {"tag": "Core Bins", "label": "Hotel Swing-Top & Pedal Bin Stainless Steel Supplier", "href": "hotel-swing-top-bin-stainless-steel-supplier.html"}
         ],
-        "next_step": "Want a durable, odour-sealed bin built to your exact requirements? Send a reference photo, drawing or sample, plus capacity, lid mechanism, material, finish and destination market, to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean focuses on hotel waste bin design and development and will confirm feasibility and quotation."
+        "next_step": "Want a durable, odour-sealed bin built to your exact requirements? Send a reference photo, drawing or sample, plus capacity, lid mechanism, material, finish and destination market, to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean focuses on hotel waste bin design and development and will confirm feasibility and quotation."
     }
 ]
 

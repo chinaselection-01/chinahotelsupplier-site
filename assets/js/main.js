@@ -28,7 +28,7 @@
         'Customization / message:',
         (data.get('message') || '')
       ];
-      var url = 'mailto:705545314@qq.com?subject=' +
+      var url = 'mailto:vmai20121@outlook.com?subject=' +
         encodeURIComponent('Product Inquiry - ' + (data.get('series') || 'Hotel Supplies')) +
         '&body=' + encodeURIComponent(lines.join('\n'));
       window.location.href = url;

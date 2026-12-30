@@ -23,7 +23,7 @@ PAGES.append({
   "desc": "Sourcing hotel PU leather tissue boxes wholesale? E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. publishes eight finishes with dimensions, colourfast and moisture-resistant PU leather, rounded edge binding, custom logo on request and matching multi-compartment organizers from one guestroom programme.",
   "keywords": "hotel PU leather tissue box wholesale, pu leather tissue box supplier china, hotel leather tissue box manufacturer, custom logo tissue box hotel, guestroom leather organizer, E-Clean",
   "lead": "A PU leather tissue box is a small item that sits on every vanity and desk, so finish consistency and the ability to match the rest of the guestroom set matter as much as the unit itself. This guide lists the eight published finishes, their exact dimensions and the matching organizer range from the E-Clean 2026 product manual, so a purchasing team can specify a coordinated set before requesting a quotation.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> supplies PU leather single tissue boxes in <strong>eight published finishes</strong> (Cream Smooth, Cream Stripe, Grey Marble, Black Cross Grain, Sage Green, Dark Green Stripe, Orange Smooth, Orange Stripe), around 21 × 13 × 9.4 cm, with colourfast, moisture-resistant, scratch-resistant PU leather, soft rounded edge binding and custom logo on request. Matching multi-compartment organizers and a hand-woven PU leather basket are available in the same programme. Send your finish list and quantity to <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> supplies PU leather single tissue boxes in <strong>eight published finishes</strong> (Cream Smooth, Cream Stripe, Grey Marble, Black Cross Grain, Sage Green, Dark Green Stripe, Orange Smooth, Orange Stripe), around 21 × 13 × 9.4 cm, with colourfast, moisture-resistant, scratch-resistant PU leather, soft rounded edge binding and custom logo on request. Matching multi-compartment organizers and a hand-woven PU leather basket are available in the same programme. Send your finish list and quantity to <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
   "wa_text": "Hi, I am sourcing hotel PU leather tissue boxes wholesale. Please send the finish list, matching organizers and quotation.",
   "mail_subject": "Hotel PU leather tissue box wholesale inquiry",
   "mail_body": "Hi, please send the PU leather tissue box specification sheet and pricing for the finishes I am considering. My quantity and destination are: ",
@@ -116,7 +116,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your chosen finishes, quantity by finish, organizer requirements and logo artwork by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
+  "next_step": "Send your chosen finishes, quantity by finish, organizer requirements and logo artwork by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
 })
 
 PAGES.append({
@@ -133,7 +133,7 @@ PAGES.append({
   "desc": "Looking for a hotel swing-top and pedal bin stainless steel supplier? E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. publishes a covered stainless steel series with 7L, 10L and 15L swing-top bins in black, silver and gold finishes, plus 5L and 12L pedal versions in stainless steel and black.",
   "keywords": "hotel swing top bin stainless steel supplier, hotel pedal bin manufacturer china, covered hotel waste bin stainless steel, swing lid hotel bin, hands free hotel pedal bin, E-Clean",
   "lead": "Covered bins are specified when a guest room or public washroom needs the waste out of sight. The E-Clean 2026 manual groups swing-top and pedal models into one covered stainless steel series with published capacities and selected dimensions. This guide lays out the exact variants so a buyer can choose between a swing lid and a foot pedal by room type before requesting a quotation.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> supplies a covered stainless steel series with <strong>swing-top bins</strong> in 7L Black and Silver (Ø200 × H250 mm), 10L Gold (Ø200 × H310 mm), 10L Silver and Black, and 15L Silver and Gold, plus <strong>pedal bins</strong> in 5L and 12L with stainless steel or black finishes. The company operates two production bases in Guangzhou and Qingyuan and an office and warehouse in Shaxi, Panyu. Send your model list and quantity to <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> supplies a covered stainless steel series with <strong>swing-top bins</strong> in 7L Black and Silver (Ø200 × H250 mm), 10L Gold (Ø200 × H310 mm), 10L Silver and Black, and 15L Silver and Gold, plus <strong>pedal bins</strong> in 5L and 12L with stainless steel or black finishes. The company operates two production bases in Guangzhou and Qingyuan and an office and warehouse in Shaxi, Panyu. Send your model list and quantity to <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
   "wa_text": "Hi, I am sourcing hotel swing-top and pedal stainless steel bins. Please send the specification sheet and quotation.",
   "mail_subject": "Hotel swing-top and pedal bin inquiry",
   "mail_body": "Hi, please send the specification sheet and pricing for the covered stainless steel bin series. My quantity and destination are: ",
@@ -211,7 +211,7 @@ PAGES.append({
     {"q": "Does E-Clean make foot pedal hotel bins?", "a": "Yes. The covered stainless steel series includes 5L and 12L pedal bins in both stainless steel and black finishes."},
     {"q": "Can the swing-top and pedal bins be matched to a hotel finish schedule?", "a": "Published finishes include silver, black and gold stainless steel, and E-Clean states that logo and specifications are customizable on request. Confirm custom finish options and logo placement directly with E-Clean."},
     {"q": "What is the difference between the covered series and the open-top stainless steel round bins?", "a": "The covered series uses a swing-top lid or foot pedal to keep waste out of sight in 5L to 15L sizes. The open-top 201 stainless steel round series runs from 8L to 22L with a bottom rubber ring and no lid."},
-    {"q": "How do I get pricing on E-Clean swing-top and pedal bins?", "a": "Send the opening style, capacity, finish, quantity, logo requirement and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity, lead time and documentation are confirmed directly by E-Clean."}
+    {"q": "How do I get pricing on E-Clean swing-top and pedal bins?", "a": "Send the opening style, capacity, finish, quantity, logo requirement and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity, lead time and documentation are confirmed directly by E-Clean."}
   ],
   "related": [
     {"tag": "Core Bins", "label": "Hotel Trash Can Supplier China", "href": "hotel-trash-can-supplier-china.html"},
@@ -220,7 +220,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your swing-top or pedal model list, finish, quantity and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
+  "next_step": "Send your swing-top or pedal model list, finish, quantity and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
 })
 
 PAGES.append({
@@ -237,7 +237,7 @@ PAGES.append({
   "desc": "Sourcing hotel dual-compartment recycling bins? E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. publishes three dual-compartment shapes — oval in orange and dark green, square in black and grey, and round with a black body and grey inner — with sorting markings, two-compartment inserts and custom logo on request.",
   "keywords": "hotel dual compartment recycling bin manufacturer, hotel recycling bin supplier china, two compartment hotel waste bin, hotel sorting bin manufacturer, recyclable non recyclable hotel bin, E-Clean",
   "lead": "A recycling bin only works if guests understand which side to use. E-Clean's 2026 manual shows three dual-compartment designs with printed sorting marks and pictograms, so a property can choose a shape and colour code that fits its corridor, lobby or F&amp;B area. This guide lays out what is actually printed on each model and what to confirm before ordering.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> manufactures three <strong>dual-compartment sorting bins</strong>: an Oval Dual-Compartment in Orange and Dark Green marked Non-Recyclable and Recyclable, a Square Dual-Compartment in Black and Grey with a two-compartment insert and waste pictograms, and a Round Dual-Compartment with a Black Body and Grey Inner insert. Logo and specifications are customizable on request. Send your model list and quantity to <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> manufactures three <strong>dual-compartment sorting bins</strong>: an Oval Dual-Compartment in Orange and Dark Green marked Non-Recyclable and Recyclable, a Square Dual-Compartment in Black and Grey with a two-compartment insert and waste pictograms, and a Round Dual-Compartment with a Black Body and Grey Inner insert. Logo and specifications are customizable on request. Send your model list and quantity to <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
   "wa_text": "Hi, I am sourcing hotel dual-compartment recycling bins. Please send the specification sheet and quotation.",
   "mail_subject": "Hotel dual-compartment recycling bin inquiry",
   "mail_body": "Hi, please send the specification sheet and pricing for the dual-compartment sorting bins. My quantity and destination are: ",
@@ -319,7 +319,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your preferred sorting bin shape, quantity, label or logo requirement and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the dimensions, pricing and delivery terms for your project."
+  "next_step": "Send your preferred sorting bin shape, quantity, label or logo requirement and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the dimensions, pricing and delivery terms for your project."
 })
 
 PAGES.append({
@@ -336,7 +336,7 @@ PAGES.append({
   "desc": "Looking for a hotel beverage bin 55L supplier? E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. publishes a colour-series beverage waste range in 55L Dark Green (380 × 910 mm), 35L White (300 × 810 mm) and 25L Orange (250 × 750 mm), with plastic or galvanized inner liners and custom logo on request.",
   "keywords": "hotel beverage bin 55L supplier, hotel beverage waste bin manufacturer china, 55L 35L 25L hotel bin, colored beverage bin hotel, large capacity hotel waste bin, E-Clean",
   "lead": "Food and beverage outlets generate a different waste profile from guest rooms: higher volume, more cups and bottles, and a need for bins that read clearly from across a lobby or pool deck. E-Clean's 2026 manual publishes a three-size colour-series beverage range with millimetre dimensions and liner details. This guide gives the exact figures so an F&amp;B or property team can plan capacity and placement before requesting a quotation.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> supplies a colour-series beverage bin range in three published sizes: <strong>55L Dark Green (380 × 910 mm, plastic inner liner)</strong>, <strong>35L White (300 × 810 mm, plastic inner liner)</strong> and <strong>25L Orange (250 × 750 mm, galvanized inner liner)</strong>. The company operates two production bases in Guangzhou and Qingyuan plus an office and warehouse in Shaxi, Panyu, and offers custom logo and specifications on request. Send your model list and quantity to <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> supplies a colour-series beverage bin range in three published sizes: <strong>55L Dark Green (380 × 910 mm, plastic inner liner)</strong>, <strong>35L White (300 × 810 mm, plastic inner liner)</strong> and <strong>25L Orange (250 × 750 mm, galvanized inner liner)</strong>. The company operates two production bases in Guangzhou and Qingyuan plus an office and warehouse in Shaxi, Panyu, and offers custom logo and specifications on request. Send your model list and quantity to <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
   "wa_text": "Hi, I am sourcing hotel beverage bins in 55L, 35L and 25L. Please send the specification sheet and quotation.",
   "mail_subject": "Hotel beverage bin 55L / 35L / 25L inquiry",
   "mail_body": "Hi, please send the specification sheet and pricing for the beverage bin colour series. My quantity and destination are: ",
@@ -407,7 +407,7 @@ PAGES.append({
     {"q": "What inner liners come with the 55L, 35L and 25L beverage bins?", "a": "The manual specifies a plastic inner liner for the 55L and 35L models, and a galvanized inner liner for the 25L model."},
     {"q": "Can E-Clean add a hotel or F&B outlet logo to the beverage bins?", "a": "Yes. Logo and specifications are customizable on request. Send your logo artwork, placement preference and quantity to confirm the marking method with E-Clean."},
     {"q": "How do the beverage bins compare with the dual-compartment recycling bins?", "a": "Beverage bins are single-stream coloured bins in 25L, 35L and 55L with published dimensions. Dual-compartment sorting bins split waste into two streams with Non-Recyclable and Recyclable marks or pictograms, but no dimensions are printed in the manual."},
-    {"q": "How do I get a quotation for E-Clean beverage bins?", "a": "Send the capacity mix, quantity by size, logo or label requirement and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity, lead time and documentation are confirmed directly by E-Clean."}
+    {"q": "How do I get a quotation for E-Clean beverage bins?", "a": "Send the capacity mix, quantity by size, logo or label requirement and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity, lead time and documentation are confirmed directly by E-Clean."}
   ],
   "related": [
     {"tag": "Sorting & Beverage", "label": "Hotel Dual-Compartment Recycling Bin Manufacturer", "href": "hotel-dual-compartment-recycling-bin-manufacturer.html"},
@@ -416,7 +416,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your 55L / 35L / 25L quantity mix, logo or label requirement and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
+  "next_step": "Send your 55L / 35L / 25L quantity mix, logo or label requirement and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
 })
 
 PAGES.append({
@@ -433,7 +433,7 @@ PAGES.append({
   "desc": "Looking for OEM ODM hotel guestroom accessories from China? E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. integrates R&D, production and customization, offering custom logos, colours, materials and dimensions across resin crafts, acrylic organizers, PU leather accessories and hotel bins, supported by two production bases in Guangzhou and Qingyuan.",
   "keywords": "OEM ODM hotel guestroom accessories China, custom hotel guestroom supplies manufacturer, hotel amenity accessories custom logo, private label hotel guestroom products, E-Clean customization",
   "lead": "An OEM or ODM brief for guestroom accessories is only as good as the supplier's ability to hold one standard across bins, trays, tissue boxes and organizers. E-Clean's company profile describes a manufacturer integrating R&D, production and customization, with two production bases and a published guestroom programme across four material families. This guide maps what can be specified, what the manual actually publishes, and what E-Clean confirms directly.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> is a Guangzhou-based manufacturer integrating <strong>R&D, production and customization</strong> of high-end hotel guestroom supplies. It operates two modern production bases in Guangzhou and Qingyuan, plus an office and large warehouse in Shaxi, Panyu, and supplies star hotels, property enterprises and hotel supplies distributors. <strong>Logo, colour, material and dimensions are customizable on request</strong> across bins, resin crafts, acrylic organizers and PU leather accessories. Send your specification or sample brief to <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> is a Guangzhou-based manufacturer integrating <strong>R&D, production and customization</strong> of high-end hotel guestroom supplies. It operates two modern production bases in Guangzhou and Qingyuan, plus an office and large warehouse in Shaxi, Panyu, and supplies star hotels, property enterprises and hotel supplies distributors. <strong>Logo, colour, material and dimensions are customizable on request</strong> across bins, resin crafts, acrylic organizers and PU leather accessories. Send your specification or sample brief to <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
   "wa_text": "Hi, I am looking for OEM ODM hotel guestroom accessories. Please send your customization options and quotation.",
   "mail_subject": "OEM ODM hotel guestroom accessories inquiry",
   "mail_body": "Hi, please send your customization options and pricing for the guestroom accessories programme. My specification, quantity and destination are: ",
@@ -509,7 +509,7 @@ PAGES.append({
     {"q": "Which product families can be customized?", "a": "The manual covers premium trash cans, acrylic products, resin crafts and high-grade leather goods. Logo, colour, material and dimensions can be specified on request across these families."},
     {"q": "Where are E-Clean's production bases?", "a": "The 2026 company profile states two modern production bases in Guangzhou and Qingyuan, plus an office and large warehouse in Shaxi, Panyu District, Guangzhou."},
     {"q": "Does E-Clean publish MOQ, lead time or pricing for OEM orders?", "a": "No. The product manual does not publish minimum order quantities, delivery times, prices, samples or certifications. These terms are confirmed directly by E-Clean against your specification brief."},
-    {"q": "How do I start an OEM or ODM enquiry with E-Clean?", "a": "Send the product family or reference model, logo artwork, colour and material requirements, target dimensions, quantity, destination and required documents to 705545314@qq.com or WhatsApp +86 186 6602 3051."}
+    {"q": "How do I start an OEM or ODM enquiry with E-Clean?", "a": "Send the product family or reference model, logo artwork, colour and material requirements, target dimensions, quantity, destination and required documents to vmai20121@outlook.com or WhatsApp +86 186 6602 3051."}
   ],
   "related": [
     {"tag": "Guestroom Accessories", "label": "Hotel PU Leather Tissue Box Wholesale", "href": "hotel-pu-leather-tissue-box-wholesale.html"},
@@ -518,7 +518,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your model list, logo artwork, colour and dimension requirements, quantity and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the customization scope, pricing and delivery terms for your project."
+  "next_step": "Send your model list, logo artwork, colour and dimension requirements, quantity and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the customization scope, pricing and delivery terms for your project."
 })
 
 if __name__ == "__main__":

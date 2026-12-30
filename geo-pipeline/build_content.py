@@ -22,7 +22,7 @@ PAGES.append({
   "desc": "Looking for a hotel trash can supplier in China? E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. offers 13 series of hotel bins and guestroom accessories from two production bases in Guangzhou and Qingyuan, with published dimensions, 201 and 410 stainless steel options, custom logos and finishes on request.",
   "keywords": "hotel trash can supplier china, hotel waste bin manufacturer, china hotel bin supplier, stainless steel hotel trash can, custom hotel waste bin, E-Clean",
   "lead": "A hotel bin specification is decided by zone, capacity, construction and finish — not by a single catalogue photo. This guide pulls the exact dimensions, materials and colour options from the E-Clean 2026 product manual so a purchasing team can shortlist models before requesting a quotation.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> is a Guangzhou-based hotel trash can manufacturer with two production bases in Guangzhou and Qingyuan and an office and large warehouse in Shaxi, Panyu. Its 2026 manual covers guest room round bins, 201 and 410 stainless steel open-top, swing-top, pedal, lobby, sorting and beverage bins, plus resin, acrylic and leather guestroom accessories. Logo, colour, material and dimensions are customizable on request. Send your model list and quantity to <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> is a Guangzhou-based hotel trash can manufacturer with two production bases in Guangzhou and Qingyuan and an office and large warehouse in Shaxi, Panyu. Its 2026 manual covers guest room round bins, 201 and 410 stainless steel open-top, swing-top, pedal, lobby, sorting and beverage bins, plus resin, acrylic and leather guestroom accessories. Logo, colour, material and dimensions are customizable on request. Send your model list and quantity to <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> for pricing and delivery terms.",
   "wa_text": "Hi, I am sourcing hotel trash cans from China. Please send the specification sheet and quotation for my project.",
   "mail_subject": "Hotel trash can sourcing inquiry",
   "mail_body": "Hi, please send the specification sheet and pricing for the hotel bin series I am considering. My project quantity and destination are: ",
@@ -107,7 +107,7 @@ PAGES.append({
     {"q": "Which stainless steel grades are used in E-Clean hotel bins?", "a": "The manual specifies 201 stainless steel for the open-top round bins and round receptacle bins, and 410 stainless steel for the rectangular round-opening lobby bins. Guest Room Cans use an inner plastic bucket with an outer coated finish and a silent bottom strip."},
     {"q": "Can E-Clean customize logo, colour and dimensions?", "a": "Yes. Logo and specifications are customizable on request. E-Clean integrates R&D, production and customization, and provides pre-sales consultation, personalized customization and after-sales support. Confirm the exact logo method and custom dimensions in your enquiry."},
     {"q": "What sizes are available for hotel guestroom bins?", "a": "Guest Room Cans are Ø225 × H265 mm in eight finishes. Slim bins are 270 × 135 × 280 mm and square bins are 265 × 180 × 300 mm. Stainless steel open-top round bins come in 8L (Ø200 × H250 mm), 10L (Ø225 × H265 mm), 15L (Ø243 × H330 mm), 18L (Ø243 × H400 mm) and 22L (Ø243 × H500 mm)."},
-    {"q": "How do I get a quotation from E-Clean?", "a": "Send the series or model, quantity, finish or logo requirement and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity, lead time and documentation are confirmed directly by E-Clean against your specification."}
+    {"q": "How do I get a quotation from E-Clean?", "a": "Send the series or model, quantity, finish or logo requirement and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity, lead time and documentation are confirmed directly by E-Clean against your specification."}
   ],
   "related": [
     {"tag": "Guestroom Bins", "label": "Wholesale Hotel Guestroom Waste Bin Manufacturer", "href": "wholesale-hotel-guestroom-waste-bin-manufacturer.html"},
@@ -116,7 +116,7 @@ PAGES.append({
     {"tag": "Service", "label": "Customization Options", "href": "../customization.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your series or model list, quantity, finish or logo requirement and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
+  "next_step": "Send your series or model list, quantity, finish or logo requirement and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification, pricing and delivery terms for your project."
 })
 
 PAGES.append({
@@ -133,7 +133,7 @@ PAGES.append({
   "desc": "Source guestroom waste bins direct from E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. Coated round bins Ø225 × H265 mm, 201 stainless steel open-top 8L–22L, ribbed, slim, square, swing-top and pedal series, with custom logo and finishes on request.",
   "keywords": "wholesale hotel guestroom waste bin manufacturer, hotel guest room trash can, guestroom bin supplier China, coated guest room bin, stainless steel hotel bedroom bin, E-Clean",
   "lead": "The guestroom bin is one of the most repeated items in a hotel FF&E list, so getting its size, opening style and finish right matters across every room. This guide compares the guestroom-suitable series in the E-Clean 2026 manual side by side, using only published specifications.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> manufactures guestroom waste bins in coated-finish round (Ø225 × H265 mm, 8 colours), 201 stainless steel open-top (8L to 22L), ribbed (10L and 15L), slim (270 × 135 × 280 mm), square (265 × 180 × 300 mm), swing-top (7L, 10L, 15L) and pedal (5L, 12L) versions. Guest Room Cans use an inner plastic bucket with a silent bottom strip. Logo and specifications are customizable on request — contact <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> manufactures guestroom waste bins in coated-finish round (Ø225 × H265 mm, 8 colours), 201 stainless steel open-top (8L to 22L), ribbed (10L and 15L), slim (270 × 135 × 280 mm), square (265 × 180 × 300 mm), swing-top (7L, 10L, 15L) and pedal (5L, 12L) versions. Guest Room Cans use an inner plastic bucket with a silent bottom strip. Logo and specifications are customizable on request — contact <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
   "wa_text": "Hi, I need a quotation for wholesale hotel guestroom waste bins. Please send sizes, finishes and pricing.",
   "mail_subject": "Guestroom waste bin wholesale inquiry",
   "mail_body": "Hi, please send the guestroom bin specification sheet and pricing. Series / quantity / finish / destination: ",
@@ -200,7 +200,7 @@ PAGES.append({
     {"q": "What is the difference between Guest Room Cans and stainless steel open-top bins?", "a": "Guest Room Cans have an inner plastic bucket, an outer coated finish and a silent bottom strip, and come in eight colours. The open-top round series is 201 stainless steel with a bottom rubber ring, offered in five capacities from 8L to 22L."},
     {"q": "Can guestroom bins carry a hotel logo?", "a": "Logo and specifications are customizable on request. E-Clean integrates R&D, production and customization; send your logo artwork and placement requirement with your model list so the customization scope can be confirmed."},
     {"q": "Does E-Clean supply covered and hands-free guestroom bins?", "a": "Yes. The covered stainless steel series includes swing-top bins in 7L, 10L and 15L and hands-free pedal bins in 5L and 12L, with silver, black and gold options."},
-    {"q": "How do I request a wholesale quotation for guestroom bins?", "a": "Send your model list, quantity by finish, opening style, logo requirement and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed by E-Clean against your brief."}
+    {"q": "How do I request a wholesale quotation for guestroom bins?", "a": "Send your model list, quantity by finish, opening style, logo requirement and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed by E-Clean against your brief."}
   ],
   "related": [
     {"tag": "Core Bins", "label": "Hotel Trash Can Supplier China", "href": "hotel-trash-can-supplier-china.html"},
@@ -208,7 +208,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your guestroom bin model list, quantity by finish, logo requirement and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will return the specification sheet and pricing."
+  "next_step": "Send your guestroom bin model list, quantity by finish, logo requirement and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will return the specification sheet and pricing."
 })
 
 PAGES.append({
@@ -225,7 +225,7 @@ PAGES.append({
   "desc": "E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. supplies custom logo hotel acrylic guestroom organizers: back-panel holder, double compartment organizer, tissue box, rectangular tray, double cup drawer box and acrylic stand, in four colourways with logo customization on request.",
   "keywords": "custom logo hotel acrylic guestroom organizer, hotel acrylic organizer supplier, hotel desk organizer custom logo, acrylic tissue box hotel, hotel amenity tray manufacturer, E-Clean",
   "lead": "Acrylic organizers sit on the desk and vanity where guests notice details first. E-Clean's matte black acrylic programme covers six pieces with published dimensions and four colourways, with custom logo available on request. This guide lists every piece so you can specify a complete set rather than one-off items.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> offers a coordinated matte black acrylic guestroom organizer programme in six published sizes — Back-panel Holder 80 × 30 × 160 mm, Double Compartment Organizer 155 × 90 × 100 mm, Tissue Box 240 × 125 × 70 mm, Rectangular Tray 400 × 300 × 30 mm, Double Cup Drawer Box 300 × 90 × 180 mm and Acrylic Stand 17 × 6 × 13.9 cm — in Black &amp; Gold, Teal Blue, Wood Grain and Red. Custom logo and specifications are on request. Contact <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> offers a coordinated matte black acrylic guestroom organizer programme in six published sizes — Back-panel Holder 80 × 30 × 160 mm, Double Compartment Organizer 155 × 90 × 100 mm, Tissue Box 240 × 125 × 70 mm, Rectangular Tray 400 × 300 × 30 mm, Double Cup Drawer Box 300 × 90 × 180 mm and Acrylic Stand 17 × 6 × 13.9 cm — in Black &amp; Gold, Teal Blue, Wood Grain and Red. Custom logo and specifications are on request. Contact <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
   "wa_text": "Hi, I am interested in custom logo hotel acrylic guestroom organizers. Please send the specification sheet and pricing.",
   "mail_subject": "Custom logo acrylic guestroom organizer inquiry",
   "mail_body": "Hi, please send the acrylic organizer specification sheet, logo options and pricing. Quantity / colourway / destination: ",
@@ -282,7 +282,7 @@ PAGES.append({
         "<tr><td>Related items</td><td>Whether resin or PU leather accessories are needed from the same supplier</td></tr>"
         "<tr><td>Destination &amp; documents</td><td>Delivery location and any documentation your project requires</td></tr>"
         "</tbody></table></div>"
-        "<p>Pricing, minimum order quantities, lead time and samples are confirmed directly by E-Clean against this brief; they are not published in the product manual. Send the list by email to <strong>705545314@qq.com</strong> or on WhatsApp to <strong>+86 186 6602 3051</strong>, or use the <a class=\"gold\" href=\"../contact.html\">enquiry form</a>.</p>"
+        "<p>Pricing, minimum order quantities, lead time and samples are confirmed directly by E-Clean against this brief; they are not published in the product manual. Send the list by email to <strong>vmai20121@outlook.com</strong> or on WhatsApp to <strong>+86 186 6602 3051</strong>, or use the <a class=\"gold\" href=\"../contact.html\">enquiry form</a>.</p>"
     }
   ],
   "faqs": [
@@ -290,7 +290,7 @@ PAGES.append({
     {"q": "What colourways are available for the acrylic organizers?", "a": "The matte black acrylic guestroom organizer programme is shown in four colourways: Black & Gold, Teal Blue, Wood Grain and Red."},
     {"q": "Can E-Clean add a custom hotel logo to acrylic organizers?", "a": "Yes. Logo and specifications are customizable on request. Send your logo artwork, the piece you want marked and the placement with your enquiry, and confirm the exact marking method with E-Clean before production."},
     {"q": "Can acrylic organizers be coordinated with other guestroom accessories?", "a": "Yes. E-Clean also supplies travertine-look and black-trim resin crafts, PU leather tissue boxes in eight finishes, multi-compartment leather organizers and a hand-woven PU leather storage basket, so a whole guestroom accessory set can be sourced from one supplier."},
-    {"q": "How do I get pricing for custom logo acrylic organizers?", "a": "Send the list of pieces, quantities, colourway, logo artwork and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed directly by E-Clean."}
+    {"q": "How do I get pricing for custom logo acrylic organizers?", "a": "Send the list of pieces, quantities, colourway, logo artwork and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed directly by E-Clean."}
   ],
   "related": [
     {"tag": "Guestroom Accessories", "label": "Hotel Resin Tissue Box Supplier", "href": "hotel-resin-tissue-box-supplier.html"},
@@ -298,7 +298,7 @@ PAGES.append({
     {"tag": "Service", "label": "Customization Options", "href": "../customization.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your piece list, quantities, colourway, logo artwork and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the customization scope and pricing."
+  "next_step": "Send your piece list, quantities, colourway, logo artwork and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the customization scope and pricing."
 })
 
 PAGES.append({
@@ -315,7 +315,7 @@ PAGES.append({
   "desc": "E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. supplies hotel resin tissue boxes and coordinated guestroom accessories: the off-white porous Travertine Collection and the black resin with gold trim Black Trim Collection, with custom logo and specifications on request.",
   "keywords": "hotel resin tissue box supplier, travertine resin tissue box hotel, black resin tissue box gold trim, hotel resin guestroom accessories, resin tray supplier China, E-Clean",
   "lead": "Resin tissue boxes and trays are a common finishing touch in upscale guestrooms, where a stone-like look is wanted without stone weight or cost. E-Clean's 2026 manual defines two resin collections with clear material descriptions and matching pieces. This guide lists the tissue boxes and their companion items so you can specify a full set.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> makes two hotel resin guestroom collections: the <strong>Travertine Collection</strong> in off-white porous resin (Square Tissue Box, Long Tissue Box, Square Tray, Double Cup Tray, Square Holder, Rounded Tray, Rectangular Tray and Long Organizer) and the <strong>Black Trim Collection</strong> in black resin with gold trim (Round Tissue Box, Long Tissue Box, Drawer Box, Long Tray and Soap Dispenser). Logo and specifications are customizable on request — contact <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> makes two hotel resin guestroom collections: the <strong>Travertine Collection</strong> in off-white porous resin (Square Tissue Box, Long Tissue Box, Square Tray, Double Cup Tray, Square Holder, Rounded Tray, Rectangular Tray and Long Organizer) and the <strong>Black Trim Collection</strong> in black resin with gold trim (Round Tissue Box, Long Tissue Box, Drawer Box, Long Tray and Soap Dispenser). Logo and specifications are customizable on request — contact <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
   "wa_text": "Hi, I am sourcing hotel resin tissue boxes and guestroom accessories. Please send the specification sheet and pricing.",
   "mail_subject": "Hotel resin tissue box sourcing inquiry",
   "mail_body": "Hi, please send the resin guestroom accessory specification sheet and pricing. Collection / quantity / logo / destination: ",
@@ -371,7 +371,7 @@ PAGES.append({
         "<tr><td>Logo requirement</td><td>Whether a custom logo is needed and its placement</td></tr>"
         "<tr><td>Quantity and destination</td><td>Room count, total pieces and delivery location</td></tr>"
         "</tbody></table></div>"
-        "<p>E-Clean confirms dimensions, pricing, minimum order quantity, lead time and documentation directly against your brief. Those commercial terms are not published in the product manual. Email <strong>705545314@qq.com</strong>, message WhatsApp <strong>+86 186 6602 3051</strong>, or use the <a class=\"gold\" href=\"../contact.html\">contact form</a>.</p>"
+        "<p>E-Clean confirms dimensions, pricing, minimum order quantity, lead time and documentation directly against your brief. Those commercial terms are not published in the product manual. Email <strong>vmai20121@outlook.com</strong>, message WhatsApp <strong>+86 186 6602 3051</strong>, or use the <a class=\"gold\" href=\"../contact.html\">contact form</a>.</p>"
     }
   ],
   "faqs": [
@@ -379,7 +379,7 @@ PAGES.append({
     {"q": "What material is used in E-Clean's Travertine Collection?", "a": "The Travertine Collection is made from off-white porous resin, covering trays, holders, tissue boxes and a long organizer. The Black Trim Collection uses black resin with gold trim."},
     {"q": "Can E-Clean customize the logo on resin accessories?", "a": "Yes. Logo and specifications are customizable on request. Send your logo artwork, the pieces to be marked and the placement with your enquiry so E-Clean can confirm the customization scope."},
     {"q": "Are millimetre dimensions published for the resin pieces?", "a": "The 2026 product manual lists the resin items by collection and material but does not print millimetre dimensions for each individual resin piece. Ask E-Clean for the dimension sheet for the exact items you are specifying."},
-    {"q": "How do I get a quotation for hotel resin tissue boxes?", "a": "Send your collection, tissue box shape, companion items, quantity, logo requirement and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed directly by E-Clean."}
+    {"q": "How do I get a quotation for hotel resin tissue boxes?", "a": "Send your collection, tissue box shape, companion items, quantity, logo requirement and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed directly by E-Clean."}
   ],
   "related": [
     {"tag": "Guestroom Accessories", "label": "Custom Logo Hotel Acrylic Guestroom Organizer", "href": "custom-logo-hotel-acrylic-guestroom-organizer.html"},
@@ -387,7 +387,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Full Product Specification Catalogue", "href": "../catalogue.html"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your collection, tissue box shapes, companion items, quantity, logo requirement and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the dimensions and pricing."
+  "next_step": "Send your collection, tissue box shapes, companion items, quantity, logo requirement and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the dimensions and pricing."
 })
 
 PAGES.append({
@@ -404,7 +404,7 @@ PAGES.append({
   "desc": "E-Clean (Guangzhou) Smart Home Supplies Co., Ltd. supplies stainless steel hotel lobby receptacle bins: Ø250 × H610 mm round receptacles in 7 variants, 410 stainless steel rectangular round-opening bins 300 × 250 × 690 mm, SX-33S/SX-34S environment bins and human-figure commercial bins.",
   "keywords": "stainless steel hotel lobby receptacle bin, hotel lobby ashtray bin, 410 stainless steel hotel bin, hotel public area receptacle, hotel environment bin supplier, E-Clean",
   "lead": "Lobby and public-area receptacles take heavier use than guestroom bins and have to fit the interior architecture. E-Clean's manual specifies a round receptacle series, a rectangular round-opening series and public-area environment bins with exact dimensions and liner details. This guide compares them so you can choose by location and traffic.",
-  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> manufactures hotel lobby receptacle bins including Round Receptacle Bins at <strong>Ø250 × H610 mm</strong> in 7 variants (201 stainless steel, black coated and titanium gold, with a galvanized inner bucket), Rectangular Round-Opening Bins in <strong>410 stainless steel</strong> at <strong>300 × 250 × 690 mm</strong> with 5 finishes, and SX-33S / SX-34S environment bins. Logo and specifications are customizable on request — contact <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
+  "quick_answer": "<strong>E-Clean (Guangzhou) Smart Home Supplies Co., Ltd.</strong> manufactures hotel lobby receptacle bins including Round Receptacle Bins at <strong>Ø250 × H610 mm</strong> in 7 variants (201 stainless steel, black coated and titanium gold, with a galvanized inner bucket), Rectangular Round-Opening Bins in <strong>410 stainless steel</strong> at <strong>300 × 250 × 690 mm</strong> with 5 finishes, and SX-33S / SX-34S environment bins. Logo and specifications are customizable on request — contact <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong>.",
   "wa_text": "Hi, I am sourcing stainless steel hotel lobby receptacle bins. Please send the specification sheet and pricing.",
   "mail_subject": "Hotel lobby receptacle bin inquiry",
   "mail_body": "Hi, please send the lobby and public-area bin specification sheet and pricing. Series / quantity / finish / destination: ",
@@ -463,7 +463,7 @@ PAGES.append({
         "<tr><td>Logo requirement</td><td>Whether a hotel logo is needed</td></tr>"
         "<tr><td>Destination &amp; documents</td><td>Delivery location and any documentation your project requires</td></tr>"
         "</tbody></table></div>"
-        "<p>Pricing, minimum order quantities, lead time and samples are confirmed directly by E-Clean and are not published in the product manual. Email <strong>705545314@qq.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> with your list, or use the <a class=\"gold\" href=\"../contact.html\">contact page</a>. For a broader view of the range, start with the <a class=\"gold\" href=\"hotel-trash-can-supplier-china.html\">hotel trash can supplier guide</a>.</p>"
+        "<p>Pricing, minimum order quantities, lead time and samples are confirmed directly by E-Clean and are not published in the product manual. Email <strong>vmai20121@outlook.com</strong> or WhatsApp <strong>+86 186 6602 3051</strong> with your list, or use the <a class=\"gold\" href=\"../contact.html\">contact page</a>. For a broader view of the range, start with the <a class=\"gold\" href=\"hotel-trash-can-supplier-china.html\">hotel trash can supplier guide</a>.</p>"
     }
   ],
   "faqs": [
@@ -471,7 +471,7 @@ PAGES.append({
     {"q": "Which stainless steel grades are used in E-Clean lobby bins?", "a": "The Round Receptacle Bins are offered in 201 stainless steel as well as black coated and titanium gold finishes. The Rectangular Round-Opening Bins are specified in 410 stainless steel. Both series use a galvanized inner bucket."},
     {"q": "Do E-Clean lobby receptacles have an ashtray top?", "a": "Yes. The Human-Figure Premium Commercial bins are specified as commercial stainless steel with an ashtray top and a TRASH sign, in Silver White, Rose Gold and Dark Grey."},
     {"q": "Can lobby receptacles be customized with a hotel logo or finish?", "a": "Logo and specifications are customizable on request. E-Clean integrates R&D, production and customization; send your logo, finish and quantity requirements with your enquiry for confirmation."},
-    {"q": "How do I get a quotation for hotel lobby receptacle bins?", "a": "Send the series and variant, quantity and placement, finish, ashtray or recycling requirement and destination to 705545314@qq.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed directly by E-Clean."}
+    {"q": "How do I get a quotation for hotel lobby receptacle bins?", "a": "Send the series and variant, quantity and placement, finish, ashtray or recycling requirement and destination to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. Pricing, minimum order quantity and lead time are confirmed directly by E-Clean."}
   ],
   "related": [
     {"tag": "Core Bins", "label": "Hotel Trash Can Supplier China", "href": "hotel-trash-can-supplier-china.html"},
@@ -479,7 +479,7 @@ PAGES.append({
     {"tag": "Reference", "label": "Lobby & Sorting Catalogue Section", "href": "../catalogue.html#lobby-bins"},
     {"tag": "Hub", "label": "All Buyer's Guides", "href": "index.html"}
   ],
-  "next_step": "Send your lobby receptacle series, variants, quantity by placement, finish and destination by email to 705545314@qq.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification and pricing."
+  "next_step": "Send your lobby receptacle series, variants, quantity by placement, finish and destination by email to vmai20121@outlook.com or WhatsApp +86 186 6602 3051. E-Clean will confirm the specification and pricing."
 })
 
 if __name__ == "__main__":
