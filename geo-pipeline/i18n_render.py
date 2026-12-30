@@ -275,6 +275,13 @@ def main():
         if 'rel="alternate" hreflang="en"' not in raw:
             inject_en_string(raw, p, rel)
 
+        # Keep sister-site cross-links on English pages (idempotent)
+        from sister_sites import inject as inject_sister
+        en_now = open(p, encoding="utf-8").read()
+        en_out, _ = inject_sister(en_now, "en")
+        if en_out != en_now:
+            open(p, "w", encoding="utf-8").write(en_out)
+
         # 8 translated mirrors (from clean 1.0 English source)
         for lang in TARGET:
             s = BeautifulSoup(clean, "lxml")
@@ -283,6 +290,8 @@ def main():
             sync_faq(s)
             inject_head(s, rel, lang, lang)
             inject_switcher(s, lang, rel)
+            s_str, _ = inject_sister(str(s), lang)
+            s = BeautifulSoup(s_str, "lxml")
             if rel == "sourcing.html":
                 from sourcing_gallery import inject as inject_gallery
                 s_str, _ = inject_gallery(str(s), "/")
