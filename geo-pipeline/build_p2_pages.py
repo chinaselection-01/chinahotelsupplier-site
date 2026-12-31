@@ -77,7 +77,7 @@ P2_01 = {
         {"tag": "Guestroom Accessories", "label": "Hotel Bin Finishes: Stainless Steel vs Coated vs Resin", "href": "hotel-bin-finishes-stainless-steel-vs-coated-vs-resin.html"},
         {"tag": "Product Catalogue", "label": "Guest Room Open Bins", "href": "../categories/guest-room-open-bins.html"},
     ],
-    "next_step": "Need help matching bin sizes and finishes to your room plan? Send your room layout, target capacities and preferred finish to vmai20121@outlook.com or WhatsApp +86 186 6602 3051 — E-Clean can also develop a custom model to your drawing or sample.",
+    "next_step": "Need help matching bin sizes and finishes to your room plan? Send your room layout, target capacities and preferred finish to totti@chinahotelsupplier.com or WhatsApp +86 186 6602 3051 — E-Clean can also develop a custom model to your drawing or sample.",
 }
 
 P2_02 = {
@@ -148,7 +148,7 @@ P2_02 = {
         {"tag": "Buyer's Guide", "label": "How to Choose Hotel Waste Bins for Guestrooms", "href": "how-to-choose-hotel-waste-bins-for-guestrooms.html"},
         {"tag": "Product Catalogue", "label": "Resin Accessories", "href": "../categories/resin-accessories.html"},
     ],
-    "next_step": "Want to coordinate bin and accessory finishes for your guestrooms? Send your finish codes, room photos and target capacities to vmai20121@outlook.com or WhatsApp +86 186 6602 3051 — custom finishes and logos are available on request.",
+    "next_step": "Want to coordinate bin and accessory finishes for your guestrooms? Send your finish codes, room photos and target capacities to totti@chinahotelsupplier.com or WhatsApp +86 186 6602 3051 — custom finishes and logos are available on request.",
 }
 
 

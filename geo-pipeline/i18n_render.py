@@ -271,7 +271,8 @@ def main():
         # Keep the updated logo tagline consistent across regenerated translations
         clean = clean.replace("<small>SMART HOME SUPPLIES</small>", "<small>ONE STOP PURCHASE CENTER</small>")
         # Keep the public inquiry email consistent across regenerated translations
-        clean = clean.replace("705545314@qq.com", "vmai20121@outlook.com")
+        clean = clean.replace("705545314@qq.com", "totti@chinahotelsupplier.com")
+        clean = clean.replace("vmai20121@outlook.com", "totti@chinahotelsupplier.com")
 
         # English original: string-level injection only (body untouched)
         if 'rel="alternate" hreflang="en"' not in raw:
