@@ -34,6 +34,8 @@ src_pages = sorted(
     + [os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "categories", "*.html"))]
 )
 src_pages = [p.replace(os.sep, "/") for p in src_pages if "/geo-pipeline/" not in p]
+# Google Search Console / site-verification files are single-purpose stubs, not content pages
+src_pages = [p for p in src_pages if not re.match(r"^google[0-9a-f]+\.html$", p)]
 print("source pages:", len(src_pages))
 
 checked = 0

@@ -116,3 +116,6 @@ E-Clean operates as a one-stop hotel supplies supplier. It directly manufactures
 
 ## Multilingual versions
 This website is published in 9 languages under /{lang}/ paths (en root, ar Arabic, nl Dutch, fr French, de German, it Italian, pt Portuguese, ru Russian, es Spanish). Language versions are linked via hreflang and an in-header language switcher. All product specifications, company facts and compliance boundaries are identical across languages.
+
+## Full-text corpus
+- [llms-full.txt](https://chinahotelsupplier.com/llms-full.txt) — complete plain-text copy of every English page on this site (product specifications, buyer guides, FAQs) for retrieval and citation.
