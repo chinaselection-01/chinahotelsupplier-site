@@ -284,12 +284,14 @@ def main():
         from inquiry_bridge import inject as inject_bridge
         from admin_entry import inject as inject_admin
         from pillar_links import inject as inject_pillar
+        from specialty_links import inject as inject_specialty
         en_now = open(p, encoding="utf-8").read()
         en_out, _ = inject_sister(en_now, "en")
         en_out, _ = inject_factory(en_out, rel, "en")
         en_out, _ = inject_map(en_out, "en", rel)
         en_out, _ = inject_admin(en_out, "en", rel)
         en_out, _ = inject_pillar(en_out, rel)
+        en_out, _ = inject_specialty(en_out, rel)
         if rel == "contact.html":
             en_out, _ = inject_bridge(en_out, "en")
         if en_out != en_now:
@@ -312,6 +314,8 @@ def main():
             s_str, _ = inject_admin(str(s), lang, rel)
             s = BeautifulSoup(s_str, "lxml")
             s_str, _ = inject_pillar(str(s), rel)
+            s = BeautifulSoup(s_str, "lxml")
+            s_str, _ = inject_specialty(str(s), rel)
             s = BeautifulSoup(s_str, "lxml")
             if rel == "contact.html":
                 s_str, _ = inject_bridge(str(s), lang)
